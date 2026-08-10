@@ -1,0 +1,672 @@
+{
+  "metadata": {
+    "title": "ASTOH | Premium Stone Manufacturer",
+    "description": "ASTOH is a leading stone manufacturer in Saudi Arabia, offering premium countertops, vanities and slabs of unmatched quality. Headquartered in Dammam since 2015.",
+    "countertops": "Countertops",
+    "countertopsDescription": "Explore ASTOH's range of premium countertops featuring modern aesthetics and durable finishes.",
+    "vanities": "Vanities",
+    "vanitiesDescription": "Distinctive stone vanities crafted from luxurious natural stone.",
+    "about": "About Us",
+    "aboutDescription": "Founded in 2015, ASTOH is ranked among the best stone manufacturers in the world.",
+    "contact": "Contact",
+    "contactDescription": "Get in touch with ASTOH for support, pricing or custom stone solutions.",
+    "products": "Products",
+    "productsDescription": "Explore ASTOH's full range of large-format engineered surfaces.",
+    "collections": "Collections",
+    "collectionsDescription": "Groups of surfaces united by a shared aesthetic — from timeless marbles to deep, dramatic blacks.",
+    "applications": "Applications",
+    "applicationsDescription": "Explore how ASTOH surfaces perform across kitchens, floors, façades and more.",
+    "effects": "Effects",
+    "effectsDescription": "Find the perfect surface by the look you want to achieve.",
+    "projects": "Projects",
+    "projectsDescription": "A selection of spaces shaped by ASTOH surfaces across Saudi Arabia.",
+    "news": "News",
+    "newsDescription": "Stories, launches and updates from ASTOH.",
+    "faq": "FAQ",
+    "faqDescription": "Frequently asked questions about ASTOH surfaces.",
+    "locations": "Locations and Showrooms",
+    "locationsDescription": "ASTOH operates strategically placed locations across Saudi Arabia.",
+    "workWithUs": "Work with us",
+    "workWithUsDescription": "Join a growing team that shapes spaces across Saudi Arabia.",
+    "certifications": "Certifications",
+    "certificationsDescription": "Quality, safety and sustainability verified by independent standards.",
+    "sustainability": "Sustainability",
+    "sustainabilityDescription": "Responsible manufacturing for a better tomorrow.",
+    "sizesAndThickness": "Sizes and Thickness",
+    "sizesAndThicknessDescription": "Large-format slabs designed for seamless, monumental surfaces.",
+    "cleaningAndMaintenance": "Cleaning and Maintenance",
+    "cleaningAndMaintenanceDescription": "Keep your ASTOH surface looking flawless with simple, everyday care.",
+    "technicalDocumentation": "Technical documentation",
+    "technicalDocumentationDescription": "All our technical guides can be viewed and downloaded in PDF format.",
+    "servicesArchitects": "Services for Architects & Designers",
+    "servicesArchitectsDescription": "Technical support, samples and specifications for your most ambitious projects.",
+    "servicesStonemasons": "Assistance service for stonemasons",
+    "servicesStonemasonsDescription": "Fabrication support, tooling advice and technical training for professional fabricators.",
+    "servicesInterior": "Services for Interior Designers & Kitchen Studios",
+    "servicesInteriorDescription": "Inspiration, samples and partnership for beautiful kitchens and interiors."
+  },
+  "nav": {
+    "home": "ASTOH",
+    "about": "About Us",
+    "products": "Products",
+    "countertops": "Countertops",
+    "vanities": "Vanities",
+    "bigSlabs": "Big Slabs",
+    "contact": "Contact",
+    "language": "Language",
+    "search": "Search",
+    "searchPlaceholder": "Search our surfaces",
+    "searchHint": "Type a surface, finish or collection…",
+    "searchPrompt": "Start typing to find a surface — try “Sabbia” or “Polished”.",
+    "searchEmpty": "No surfaces found for your search.",
+    "menu": "Menu",
+    "discoverMore": "Discover more",
+    "productCta": "Explore our full range of engineered surfaces",
+    "viewAll": "View all",
+    "collections": "Collections",
+    "sizesThickness": "Sizes and Thickness",
+    "cleaning": "Cleaning and Maintenance",
+    "effects": "Effects",
+    "applications": "Applications",
+    "why": "Why ASTOH",
+    "projects": "Projects",
+    "whereToBuy": "Where to buy",
+    "company": "Company",
+    "aboutUs": "About us",
+    "locations": "Locations and Showrooms",
+    "certifications": "Certifications",
+    "workWithUs": "Work with us",
+    "news": "News",
+    "faq": "FAQ",
+    "sustainability": "Sustainability",
+    "back": "Back",
+    "backHome": "Back to home",
+    "architects": "Services for Architects & Designers",
+    "stonemasons": "Assistance service for stonemasons",
+    "interiorDesigners": "Services for Interior Designers & Kitchen Studios"
+  },
+  "footer": {
+    "tagline": "A premium stone manufacturer in Saudi Arabia, crafting countertops and vanities of unmatched quality since 2015.",
+    "companyName": "Astoh Industry Company",
+    "company": "Company",
+    "aboutUs": "About us",
+    "product": "Products",
+    "products": "Products",
+    "location": "Location",
+    "jeddah": "Jeddah",
+    "dammam": "Dammam",
+    "riyadh": "Riyadh",
+    "businessHours": "Business Hours",
+    "days": "Sunday – Thursday",
+    "hours": "8:00 am – 5:00 pm",
+    "closed": "Closed Friday & Saturday",
+    "followUs": "Follow us",
+    "contactUs": "Contact us",
+    "email": "Sales@gpmstone.com",
+    "phone": "00966 53 755 5694",
+    "crn": "Astoh Industry Company",
+    "crnLabel": "CRN: 2051055844",
+    "rights": "All rights reserved.",
+    "vanities": "Vanities",
+    "backToTop": "Back to top",
+    "support": "Support",
+    "collections": "Collections",
+    "effects": "Effects",
+    "applications": "Applications",
+    "sizesThickness": "Sizes and Thickness",
+    "cleaning": "Cleaning and Maintenance",
+    "locations": "Locations",
+    "certifications": "Certifications",
+    "sustainability": "Sustainability",
+    "workWithUs": "Work with us",
+    "news": "News",
+    "faq": "FAQ",
+    "technicalDocs": "Technical documentation"
+  },
+  "common": {
+    "loading": "Loading",
+    "notFound": "Page not found",
+    "notFoundHint": "The page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back to home"
+  },
+  "home": {
+    "heroTitle": "Sculpted by nature, perfected by ASTOH",
+    "heroWords": [
+      "ASTOH",
+      "Sculpted by nature",
+      "Perfected by stone",
+      "Since 2015"
+    ],
+    "heroSubtitle": "Ranked among the best stone manufacturers in the world. Premium countertops, vanities and slabs crafted in Dammam since 2015.",
+    "explore": "Explore Products",
+    "aboutCta": "About ASTOH",
+    "categoriesTitle": "Our Collections",
+    "categoriesSubtitle": "Surfaces engineered for the world's most discerning spaces",
+    "countertopsTitle": "Countertops",
+    "countertopsDesc": "Modern & elegant surfaces for kitchens and bathrooms",
+    "vanitiesTitle": "Vanities",
+    "vanitiesDesc": "Statement pieces in premium natural stone",
+    "bigSlabsTitle": "Big Slabs",
+    "bigSlabsDesc": "Full-size slabs of exquisite natural beauty",
+    "featuredTitle": "Signature Collections",
+    "featuredSubtitle": "A curated selection of our most sought-after stones",
+    "viewAll": "View all",
+    "whyTitle": "Why ASTOH?",
+    "whyText": "Founded in 2015 by the Gulf Power Marine Company, ASTOH has shown an impressive ability to do what others said it could not. Ranked among the best stone manufacturers in the world, we operate with a global workforce of over 50 talented individuals — constantly growing, investing heavily in technology and innovation.",
+    "statSince": "Founded",
+    "statCities": "Cities",
+    "statWorkforce": "Talented team",
+    "statSinceValue": "2015",
+    "statCitiesValue": "2",
+    "statWorkforceValue": "50+",
+    "ctaTitle": "Ready to shape your space with natural stone?",
+    "ctaSubtitle": "Reach out to our team for quotes, samples and tailored solutions — we'd love to bring your vision to life.",
+    "ctaButton": "Talk to us",
+    "partnersEyebrow": "Partner Brands",
+    "partnersTitle": "Distributing the world's leading surfaces",
+    "partnersSubtitle": "ASTOH works with the most respected engineered-surface manufacturers in the world.",
+    "silestoneName": "Silestone®",
+    "silestoneDesc": "Quartz & mineral surfaces",
+    "dektonName": "Dekton®",
+    "dektonDesc": "Ultra-compact architectural surfaces",
+    "laminamName": "Laminam®",
+    "laminamDesc": "Large-format porcelain slabs",
+    "appKitchenWorktops": "Kitchen Worktops",
+    "appFlooring": "Flooring",
+    "appWallCladding": "Wall Cladding",
+    "appBigSlabs": "Big Slabs",
+    "typoImageTitle": "The art of engineered stone",
+    "typoImageBody": "Every ASTOH surface is born from a dialogue between natural stone and advanced ceramic engineering. We distribute the world's leading engineered-surface brands, bringing large-format, minimum-thickness surfaces to exterior architecture, interior design and furnishings.",
+    "typoImageCta": "Discover more",
+    "servicesTitle": "Surfaces for every space",
+    "servicesSubtitle": "From kitchens to façades, our engineered stone adapts to the most demanding projects.",
+    "newsTitle": "Latest news",
+    "newsReadAll": "Read all the news",
+    "newsTag": "News",
+    "newsItem1Title": "ASTOH at the Salone del Mobile",
+    "newsItem1Date": "March 2026",
+    "newsItem2Title": "New arrivals: the big slab collection",
+    "newsItem2Date": "February 2026",
+    "newsItem3Title": "ASTOH named among the best stone manufacturers",
+    "newsItem3Date": "January 2026",
+    "newsItem4Title": "Behind the surface: our production process",
+    "newsItem4Date": "December 2025"
+  },
+  "about": {
+    "heroBadge": "Our Story",
+    "heroTitle": "About ASTOH",
+    "why": "Why ASTOH?",
+    "found": "Founded in 2015 by the Gulf Power Marine Company, it has shown an impressive ability to do what others have said it cannot do. Ranked among the best stone manufacturers in the world, ASTOH is a public company headquartered in Dammam, Saudi Arabia. Today, the company has operations in two cities with a global workforce of over 50 talented individuals. Our company is constantly growing, mutually sharing beneficial knowledge and ideas, aspiring to shape and create places to live, work, and feel comfortable with ourselves and with others. Because we are constantly looking to the future, we are investing heavily in technology and innovation.",
+    "vision": "ASTOH Vision",
+    "visionDescription": "With all of the accomplishments we have gratefully witnessed over the years at Astoh Industry Company, we believe our potential for growth subsists. We have the necessary tools for the road ahead, which will require constant innovation and improvement in our products, services, processes and other essentials for your overall satisfaction as a client. By means of our expert personnel, first-rate suppliers and outstanding services, I can assure you unsurpassed quality of business, to meet your esteemed standards. Utilizing a multitude of distribution channels to provide fast, reliable and sincere solutions.",
+    "focus": "ASTOH Focus",
+    "focusDescription": "As industry experts, we expect a good year ahead. With a strong focus, all of us here are enthusiastic to provide you fulfilling products and services. Our aim is to redefine and shape spaces, so that they become an expression of our personality and give rise to places to live and work and feel at ease with ourselves and with others.",
+    "title": "About us",
+    "heroHeading": "Together, for well-being",
+    "heroBody": "We design premium quality natural surfaces to inspire architects, designers, and all those who wish to shape places where we can live well and feel confident. From kitchen worktops to furnishing elements, flooring and cladding, and also exterior façades: for us, every space tells a story."
+  },
+  "countertops": {
+    "heroBadge": "Countertops",
+    "heroTitle": "Countertops",
+    "heroSubtitle": "Explore ASTOH's range of premium countertops featuring modern aesthetics and durable finishes. Perfect for kitchens, bathrooms and more."
+  },
+  "vanities": {
+    "heroBadge": "Vanities",
+    "heroTitle": "Vanities",
+    "heroSubtitle": "Distinctive pieces crafted from luxurious natural stone, adding a refined statement to any bathroom."
+  },
+  "contact": {
+    "heroBadge": "Get in Touch",
+    "heroTitle": "Contact ASTOH",
+    "heroSubtitle": "Have questions about our stone products or services? Our team is ready to help with support, pricing, or custom solutions.",
+    "phone": "Phone",
+    "email": "E-mail",
+    "location": "Location",
+    "headOffice": "Head Office",
+    "office": "Zou Alnoren Building (1), Office 301 — Jeddah, Al-Ashrafia",
+    "branches": "Other Branches",
+    "dammam": "Dammam: Al-Awjam Industrial Area, Qatif",
+    "riyadh": "Riyadh",
+    "businessHours": "Business Hours",
+    "days": "Sunday – Thursday",
+    "hours": "8:00 am – 5:00 pm",
+    "closed": "Closed Friday & Saturday",
+    "followUs": "Follow us",
+    "formTitle": "Send us a message",
+    "formSubtitle": "Tell us about your project and we'll get back to you shortly.",
+    "formName": "Full name",
+    "formPhone": "Phone number",
+    "formEmail": "E-mail",
+    "formMessage": "Your message",
+    "formSubmit": "Send via WhatsApp"
+  },
+  "product": {
+    "selectFinish": "Select the finish",
+    "finish": {
+      "matt": "Matt",
+      "polished": "Polished",
+      "soft": "Soft",
+      "polishedMatt": "Polished / Matt",
+      "polishedSoft": "Polished / Soft"
+    },
+    "info": "Product Information",
+    "thickness": "Thickness",
+    "thicknessValue": "12 mm",
+    "madeIn": "Made in",
+    "madeInValue": "Italy",
+    "dimensions": "Dimensions",
+    "dimensionsValue": "162 × 324 cm",
+    "finished": "Finished",
+    "mitredEdge": "Mitred Edge",
+    "mitredEdgeValue": "4 cm",
+    "advantages": "Advantages",
+    "heatResistant": "Heat resistant",
+    "scratchResistant": "Scratch resistant",
+    "noStains": "No stains",
+    "acidResistant": "Acid resistant",
+    "requestQuote": "Request a quote",
+    "whatsapp": "WhatsApp",
+    "backToProducts": "Back to products",
+    "relatedTitle": "Continue exploring",
+    "exploreMore": "View collection",
+    "note": "Note",
+    "noteDescription": "After completing the purchase we will contact you to arrange a site visit, then prepare the final order for fabrication."
+  },
+  "products": {
+    "sabbia": {
+      "name": "Sabbia",
+      "description": "Like the sand of the small islands dotting the Venetian lagoon. An intermediate colour between the lighter Corda and the darker Noce, it is a delicate surface where the wood veins give the idea of typical stakes indicating waterways."
+    },
+    "statuarietto": {
+      "name": "Statuarietto",
+      "description": "Faithfully replicates the technical and aesthetic essence of the natural stone from which it draws its inspiration. Available in modular detailing to expand the creative aesthetic further. Natural finishes benefit from anti-slip treatments."
+    },
+    "noirDesir": {
+      "name": "NoirDesir",
+      "description": "Evoking a sumptuous decorative aesthetic. Its dark hue is interrupted only by the soft movement of veining in shades of ivory, forming patterns that accentuate this precious material of classic Italian architecture."
+    },
+    "neroGreco": {
+      "name": "NeroGreco",
+      "description": "An ancient and precious material that elevates marble to an element of décor certain to be the key feature of any project. The depth of its dark colour, accentuated by delicate, pale veining, conceals an unmatched desire to impress with the timeless seduction of this classic material."
+    },
+    "altissimo": {
+      "name": "Altissimo",
+      "description": "Expresses the natural elegance of a white marble effect on flooring. Inspired by one of the most well-known and prized Italian marbles, its colour base is pure white, criss-crossed with sinuously intertwining silver-coloured veins."
+    },
+    "saharaNoir": {
+      "name": "SaharaNoir",
+      "description": "The appeal of one of the most striking marbles evokes the chromatic depth of the desert night sky, elevated to a surface of exquisite design. Exceeding in aesthetic elegance and technology one of the most beautiful stones nature has to offer: Tunisian black marble."
+    },
+    "venato": {
+      "name": "Venato",
+      "description": "The unparalleled elegance of marble and the outstanding technical performance of ceramic combine in this surface designed to enrich the spaces you decorate with its precious texture and classic look. Its structure consists of white crystalline with grey veins, making it a world-class material."
+    },
+    "neroaSpacco": {
+      "name": "Nero a Spacco",
+      "description": "The name itself refers to the characteristic surface finish of the sheets of slate from which it draws its inspiration, achieved and enhanced by the craftsmanship of the quarry workers who cut the blocks directly in the quarry. The result is a compact surface with a silky-smooth feel, which retains all the beauty of the natural material that inspires it."
+    },
+    "biancoaSpacco": {
+      "name": "Bianco a Spacco",
+      "description": "A natural material extracted only from quarries in Liguria, Italy, whose use reached its peak in the urban architecture of the medieval and Renaissance eras. Featuring a compact surface with a silky-smooth feel, it draws on and transcends tradition, creating new canons of beauty, elegance and distinction on ceramic slabs of timeless appeal."
+    },
+    "grigia": {
+      "name": "Pietra di Savoia Grigia",
+      "description": "Enhances the aesthetic appearance of the spaces it provides, giving it a cool character, solidity and placement, in addition to the tangible effect of a natural stone such as a rough diamond."
+    },
+    "antracite": {
+      "name": "Pietra di Savoia Antracite",
+      "description": "Its original inspiration is nature, represented by one of its most emblematic materials: stone. The end result is tactile and visual, expressing both the primordial concept of the earth and its potential to be shaped. Smooth and extremely lightweight."
+    },
+    "michelangelo": {
+      "name": "Michelangelo",
+      "description": "Delicate and refined, the Calacatta Michelangelo ceramic surface features fine veining ranging in colour from light grey to dove grey. Its unique appeal and luxurious aesthetic make it a popular choice for interior furnishing, especially for flooring and cladding, kitchen countertops, or sinks and washbasins."
+    },
+    "grey": {
+      "name": "Pietra Grey",
+      "description": "Inspired by the grey calcite variety of marble. With a smooth, compact appearance, its uniform background evokes shades of coal and graphite. A combination of fine white veins and the subtlest of slate-coloured linear washes suggests verve and elegance. Ideal for flooring and cladding in contemporary settings."
+    },
+    "biancoLasa": {
+      "name": "Bianco Lasa",
+      "description": "Lightweight and delicate, the veins characterising Bianco Lasa are so graceful and deliberate in their movement across the surface as to appear almost hand-drawn. Particularly effective installed in interiors as cladding, especially in the Polished finish, this high-gloss, reflective surface brings light to spaces and conveys an immediate sense of cleanliness and hygiene."
+    },
+    "assoluto": {
+      "name": "Bianco Assoluto",
+      "description": "White, a pure and minimalist surface susceptible to the most unpredictable combinations."
+    },
+    "diamind": {
+      "name": "Diamind Cream",
+      "description": "Precious like diamonds, delicate like cream. Diamond Cream is like a caress, a welcoming ally bringing warmth to interior and exterior spaces alike, enveloping them in a warm embrace."
+    },
+    "gold": {
+      "name": "Cristallo Gold",
+      "description": "Cristallo Gold combines the icy and reflective quality of white marble with the sensual preciousness of subtle amber veins with hints of gold. The Polished Starlit version, thanks to a special formula based on quartz powder, offers a particularly elegant and sophisticated bright effect."
+    }
+  },
+  "collections": {
+    "count": "Surfaces",
+    "eyebrow": "Our Collections",
+    "title": "Collections",
+    "subtitle": "Groups of surfaces united by a shared aesthetic — from timeless marbles to deep, dramatic blacks.",
+    "marmi": {
+      "name": "Marmi",
+      "description": "Timeless Italian marbles with delicate veining, polished to perfection."
+    },
+    "neri": {
+      "name": "Neri",
+      "description": "Deep, dramatic blacks with subtle movement and infinite depth."
+    },
+    "pietre": {
+      "name": "Pietre",
+      "description": "Natural stone aesthetics with a tactile, grounded character."
+    },
+    "calce": {
+      "name": "Calce",
+      "description": "Soft, warm neutral tones inspired by lime and cream plasters."
+    },
+    "nextEyebrow": "Next collection",
+    "discover": "Discover the collection",
+    "countLabel": "Collections"
+  },
+  "effects": {
+    "surfaces": "Surfaces",
+    "eyebrow": "Effects",
+    "title": "Effects",
+    "subtitle": "Find the perfect surface by the look you want to achieve.",
+    "empty": "New surfaces coming soon.",
+    "concrete": {
+      "name": "Concrete",
+      "description": "The raw, architectural look of poured concrete."
+    },
+    "marble": {
+      "name": "Marble",
+      "description": "Timeless elegance with natural veining and luminous depth."
+    },
+    "metal": {
+      "name": "Metal",
+      "description": "Cool, reflective surfaces with a metallic sheen."
+    },
+    "solidColor": {
+      "name": "Solid Colours",
+      "description": "Clean, uniform surfaces in refined colourways."
+    },
+    "stone": {
+      "name": "Stone",
+      "description": "The grounded, tactile beauty of natural stone."
+    },
+    "texture": {
+      "name": "Texture",
+      "description": "Expressive surfaces with a rich, tactile finish."
+    },
+    "wood": {
+      "name": "Wood",
+      "description": "The warmth of timber translated into durable ceramic."
+    },
+    "back": "Back to effects",
+    "emptyDescription": "Surfaces for this effect will be announced soon. Explore the other effects while you wait.",
+    "countLabel": "Effects"
+  },
+  "applications": {
+    "surfaces": "Surfaces",
+    "eyebrow": "Applications",
+    "title": "Applications",
+    "subtitle": "Explore how ASTOH surfaces perform across kitchens, floors, façades and more.",
+    "kitchenWorktops": {
+      "name": "Kitchen Worktops",
+      "description": "Modern and functional alternatives to traditional materials, combining sophisticated styling with superior performance."
+    },
+    "flooring": {
+      "name": "Flooring",
+      "description": "Large-format surfaces engineered for high-traffic residential and commercial floors."
+    },
+    "wallCladding": {
+      "name": "Wall Cladding",
+      "description": "Seamless, low-maintenance cladding for walls of any scale."
+    },
+    "exteriorFacade": {
+      "name": "Exterior façade cladding",
+      "description": "Ventilated façades that withstand the elements while keeping their beauty."
+    },
+    "furnishing": {
+      "name": "Furnishing elements",
+      "description": "Tables, consoles and custom furniture in large-format ceramic."
+    },
+    "balconyRailing": {
+      "name": "Balcony Railing Covers",
+      "description": "Lightweight, weatherproof covers that transform railings and parapets."
+    },
+    "back": "Back to applications",
+    "heroHeading": "ASTOH natural surfaces can be applied in a variety of sectors.",
+    "heroBody": "ASTOH applications are manifold and varied, ranging from the design and decoration of building interiors and exteriors, to furniture in commercial and residential premises, as well as use in industry, hospitals and hospitality settings. The extensive range of sizes and thickness versions available allow the surfaces to adapt to any architectural requirement."
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Projects",
+    "subtitle": "A selection of spaces shaped by ASTOH surfaces across Saudi Arabia.",
+    "count": "Projects",
+    "p1Title": "Jeddah Private Villa",
+    "p1Location": "Jeddah",
+    "p1Category": "Residential",
+    "p2Title": "Riyadh Corporate HQ",
+    "p2Location": "Riyadh",
+    "p2Category": "Commercial",
+    "p3Title": "Dammam Waterfront Residence",
+    "p3Location": "Dammam",
+    "p3Category": "Residential",
+    "p4Title": "AlUla Boutique Hotel",
+    "p4Location": "AlUla",
+    "p4Category": "Hospitality",
+    "p5Title": "Jeddah Penthouse",
+    "p5Location": "Jeddah",
+    "p5Category": "Residential",
+    "p6Title": "Eastern Province Showroom",
+    "p6Location": "Dammam",
+    "p6Category": "Commercial",
+    "countLabel": "Projects"
+  },
+  "news": {
+    "eyebrow": "News",
+    "title": "News",
+    "subtitle": "Stories, launches and updates from ASTOH.",
+    "count": "Articles",
+    "readAll": "Read all the news",
+    "related": "Related news",
+    "back": "Back to news",
+    "n1Title": "ASTOH at the Salone del Mobile",
+    "n1Category": "Events",
+    "n1Date": "March 2026",
+    "n1Intro": "From the historic halls of Milan, ASTOH presented its latest surfaces to a global audience of architects and designers.",
+    "n1Body1": "The Salone del Mobile is the world's most important furniture and design fair, a stage where the future of interiors is written every year. This year, ASTOH brought its signature large-format surfaces to the international spotlight.",
+    "n1Body2": "Visitors explored a curated installation showcasing the dialogue between natural stone and advanced ceramic engineering — from luminous white marbles to deep, dramatic blacks.",
+    "n1Body3": "For our team, the fair was an opportunity to exchange ideas with leading international voices and to understand, first-hand, how the world's most ambitious projects are taking shape.",
+    "n1Quote": "The best projects are the ones that begin as a conversation.",
+    "n2Title": "New arrivals: the big slab collection",
+    "n2Category": "Products",
+    "n2Date": "February 2026",
+    "n2Intro": "Full-size slabs of exquisite natural beauty are now available across ASTOH's distribution network.",
+    "n2Body1": "Large-format slabs reduce joints, create seamless surfaces and bring the full drama of the stone to life. Our new collection makes this aesthetic more accessible than ever.",
+    "n2Body2": "Whether for a kitchen island, a feature wall or a grand entrance, the big slab collection offers a surface for every ambition.",
+    "n3Title": "ASTOH named among the best stone manufacturers",
+    "n3Category": "Company",
+    "n3Date": "January 2026",
+    "n3Intro": "Recognition for a team that has shown an impressive ability to do what others said it could not.",
+    "n3Body1": "Since 2015, ASTOH has grown from a bold idea into one of the region's most trusted names in engineered stone, operating across multiple cities with a global workforce.",
+    "n3Body2": "This recognition belongs to the entire team — from the factory floor to the sales showroom — whose relentless pursuit of quality made it possible.",
+    "n3Body3": "We are constantly looking to the future, investing heavily in technology and innovation to keep raising the bar.",
+    "n3Quote": "Excellence is not an act, but a habit.",
+    "n4Title": "Behind the surface: our production process",
+    "n4Category": "Company",
+    "n4Date": "December 2025",
+    "n4Intro": "An inside look at how ASTOH surfaces go from raw material to finished masterpiece.",
+    "n4Body1": "Every ASTOH surface begins as a rigorous selection of raw materials, before being shaped, pressed and polished to exacting standards.",
+    "n4Body2": "The result is a surface that is as beautiful as it is durable — engineered to perform for decades.",
+    "n5Title": "Marble and ceramic: a timeless dialogue",
+    "n5Category": "Design",
+    "n5Date": "November 2025",
+    "n5Intro": "How advanced ceramic engineering is reimagining the world's most beloved natural stones.",
+    "n5Body1": "Marble has enchanted humanity for millennia. Today, ceramic technology lets us recreate its beauty with none of its limitations.",
+    "n5Body2": "Heat resistance, scratch resistance and effortless maintenance — without sacrificing a single vein of character.",
+    "n5Body3": "It is the best of both worlds: the soul of nature, the strength of science.",
+    "n6Title": "Shaping spaces with natural stone",
+    "n6Category": "Design",
+    "n6Date": "October 2025",
+    "n6Intro": "From kitchens to façades, ASTOH surfaces adapt to the most demanding projects.",
+    "n6Body1": "The beauty of engineered stone lies in its versatility. A single surface can anchor a kitchen, clad an entrance hall and face an entire building.",
+    "n6Body2": "Our team works closely with architects and designers to ensure every surface finds the project it was made for.",
+    "n6Quote": "Surfaces are the stage on which daily life is performed.",
+    "n7Title": "The science behind durable surfaces",
+    "n7Category": "Technology",
+    "n7Date": "September 2025",
+    "n7Intro": "What makes a surface truly last — the engineering behind ASTOH's performance guarantees.",
+    "n7Body1": "Durability is not an accident. It is the product of advanced pressing technology, high-firing temperatures and rigorous quality control.",
+    "n7Body2": "The result is a surface that resists heat, scratches, stains and acids — beautiful for decades, not just for the showroom.",
+    "n7Body3": "We test every batch to ensure the performance architects and homeowners have come to expect.",
+    "n8Title": "ASTOH inaugurates new showroom in Jeddah",
+    "n8Category": "Company",
+    "n8Date": "August 2025",
+    "n8Intro": "A new space in Jeddah to experience ASTOH surfaces up close.",
+    "n8Body1": "Our new Jeddah showroom offers architects, designers and homeowners the chance to see, touch and compare the full range of ASTOH surfaces.",
+    "n8Body2": "Visit us to explore the collections and discuss your next project with our team.",
+    "countLabel": "articles"
+  },
+  "faq": {
+    "eyebrow": "F.A.Q.",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Here you can find answers to frequently asked questions about ASTOH.",
+    "g1Title": "About our surfaces",
+    "g1q1": "What materials do ASTOH surfaces use?",
+    "g1a1": "ASTOH distributes and fabricates engineered surfaces made from natural stone, quartz and advanced ceramic technology. Our range spans marbles, stones, solid colours, textures and more.",
+    "g1q2": "What sizes and thicknesses are available?",
+    "g1a2": "Our large-format slabs are available in sizes up to 162 × 324 cm with thicknesses from 6 mm to 20 mm. Fabricated countertops typically feature a 12 mm top with a mitred 4 cm edge.",
+    "g1q3": "What finishes are available?",
+    "g1a3": "Depending on the surface, we offer Matt, Polished, Soft, Polished/Matt and Polished/Soft finishes to suit every aesthetic.",
+    "g2Title": "Care and maintenance",
+    "g2q1": "How do I clean an ASTOH surface?",
+    "g2a1": "Clean with a soft cloth and mild soapy water or a pH-neutral cleaner. Avoid abrasive pads and acidic or alkaline cleaners, and always wipe spills promptly.",
+    "g2q2": "Are ASTOH surfaces stain and heat resistant?",
+    "g2a2": "Yes. Our surfaces are engineered to be resistant to stains, heat, scratches and acids, making them ideal for kitchens, bathrooms and high-traffic areas.",
+    "g3Title": "Orders and fabrication",
+    "g3q1": "Can I request a sample?",
+    "g3a1": "Absolutely. Contact our team via WhatsApp or email and we will arrange a sample of your chosen surface for you to see and touch.",
+    "g3q2": "Do you provide installation?",
+    "g3a2": "We partner with a network of certified fabricators and installers. After completing your purchase we will arrange a site visit, then prepare the final order for fabrication.",
+    "g3q3": "What are your business hours?",
+    "g3a3": "Our team is available Sunday through Thursday, 8:00 am to 5:00 pm. We are closed on Friday and Saturday."
+  },
+  "locations": {
+    "eyebrow": "Locations",
+    "title": "Locations and Showrooms",
+    "subtitle": "In order to be closer to our customers, ASTOH operates strategically placed locations across Saudi Arabia.",
+    "headquarter": "Headquarter",
+    "branch": "Branch",
+    "hours": "Sun – Thu · 8am – 5pm",
+    "jeddah": "Jeddah",
+    "jeddahRole": "Head Office & Showroom",
+    "jeddahAddress": "Zou Alnoren Building (1), Office 301 — Jeddah, Al-Ashrafia",
+    "dammam": "Dammam",
+    "dammamRole": "Production & Fabrication",
+    "dammamAddress": "Al-Awjam Industrial Area, Qatif, Dammam",
+    "riyadh": "Riyadh",
+    "riyadhRole": "Sales Office",
+    "riyadhAddress": "Riyadh, Saudi Arabia",
+    "heroHeading": "ASTOH is closer to its customers than ever before."
+  },
+  "downloads": {
+    "eyebrow": "Downloads",
+    "title": "Technical documentation",
+    "subtitle": "All our technical guides can be viewed and downloaded in PDF format.",
+    "d1Title": "Technical guide",
+    "d1File": "ASTOH Technical Guide",
+    "d2Title": "Installation guide",
+    "d2File": "ASTOH Installation Guide",
+    "d3Title": "Care and maintenance",
+    "d3File": "ASTOH Care and Maintenance Guide",
+    "d4Title": "Fabrication guide",
+    "d4File": "ASTOH Fabrication Guide"
+  },
+  "sizes": {
+    "eyebrow": "Sizes and Thickness",
+    "title": "Sizes and Thickness",
+    "subtitle": "Large-format slabs designed for seamless, monumental surfaces.",
+    "body1": "Our slabs are available in a range of sizes up to 162 × 324 cm, allowing for fewer joints and truly seamless installations.",
+    "body2": "Thicknesses range from 6 mm for lightweight cladding to 20 mm for high-performance worktops and floors.",
+    "heroHeading": "",
+    "heroBody": "ASTOH surfaces are manufactured using state-of-the-art technologies, combining reduced thickness with large dimensions without neglecting environmental friendliness: natural raw materials, sustainable technology and entirely recyclable products."
+  },
+  "cleaning": {
+    "eyebrow": "Cleaning and Maintenance",
+    "title": "Cleaning And Maintenance Guidelines",
+    "subtitle": "Keep your ASTOH surface looking flawless with simple, everyday care.",
+    "body1": "For everyday cleaning, use a soft cloth with warm water and a mild pH-neutral detergent. Wipe in gentle strokes and dry with a clean cloth.",
+    "body2": "Avoid abrasive sponges, steel wool and acidic or alkaline cleaners. For stubborn marks, a dedicated ceramic cleaner is recommended.",
+    "body3": "Spills of coffee, oil, wine or citrus should be wiped promptly. Although our surfaces are stain-resistant, prompt cleaning keeps them looking brand new.",
+    "heroHeading": "Caring for ASTOH porcelain slabs",
+    "heroBody": "Caring for ASTOH natural surfaces is simple and does not require any specific precautions. The secret lies in an age-old recipe. Clay, water, fire: these are the ingredients which bring to life surfaces that are exceptionally strong and timeless."
+  },
+  "certifications": {
+    "eyebrow": "Certifications",
+    "title": "Certifications",
+    "subtitle": "Quality, safety and sustainability — verified by independent standards.",
+    "body1": "ASTOH operates to the highest international standards of quality, safety and environmental responsibility, across every step of our process.",
+    "body2": "Our surfaces and fabrication methods are compliant with rigorous industry certifications, giving architects and homeowners complete confidence.",
+    "heroHeading": "A measurable quality"
+  },
+  "sustainability": {
+    "eyebrow": "Sustainability",
+    "title": "SUSTAINABILITY",
+    "subtitle": "Responsible manufacturing for a better tomorrow.",
+    "body1": "At ASTOH we are committed to reducing our environmental footprint through responsible sourcing, efficient production and durable products that last for decades.",
+    "body2": "Engineered surfaces are inherently sustainable: they are produced from abundant natural materials, require minimal maintenance and never need replacement.",
+    "body3": "We are constantly investing in technology and innovation to make our processes cleaner, safer and more efficient.",
+    "heroHeading": "Sustainable design",
+    "heroBody": "At ASTOH, sustainability is intrinsic to our very DNA. By using innovative technologies and natural raw materials, we imagine spaces for the present and the future, where beauty is the expression of sustainability."
+  },
+  "technical": {
+    "eyebrow": "Technical Guide",
+    "title": "Technical documentation",
+    "subtitle": "All our technical guides can be viewed and downloaded in PDF format."
+  },
+  "services": {
+    "architects": {
+      "eyebrow": "For Architects & Designers",
+      "title": "Services for Architects & Designers",
+      "subtitle": "Technical support, samples and specifications for your most ambitious projects.",
+      "body1": "Our team supports architects and designers with technical specifications, large-format samples and project-specific guidance from concept to completion.",
+      "body2": "We work alongside you to select the right surface, finish and fabrication detail for every space — then deliver it precisely, on time.",
+      "intro": "As a manufacturer of premium quality natural surfaces, ASTOH was the first company to identify the need within the ceramic district to develop an in-house division at its HQ capable of providing assistance to architects, designers or engineers intending to include our slabs in their projects."
+    },
+    "stonemasons": {
+      "eyebrow": "For Stonemasons",
+      "title": "Assistance service for stonemasons",
+      "subtitle": "Fabrication support, tooling advice and technical training for professional fabricators.",
+      "body1": "We provide fabricators with the technical know-how to work with large-format engineered surfaces, from cutting and edging to installation best practices.",
+      "body2": "Our assistance service includes fabrication guides, tooling recommendations and direct support from our technical team.",
+      "intro": "The assistance service for stonemasons and installers provides dedicated technical support, training and fabrication guidance to ensure every ASTOH surface is installed to the highest standard."
+    },
+    "interior": {
+      "eyebrow": "For Interior Designers & Kitchen Studios",
+      "title": "Services for Interior Designers & Kitchen Studios",
+      "subtitle": "Inspiration, samples and partnership for beautiful kitchens and interiors.",
+      "body1": "From concept kitchens to complete interior fit-outs, we support interior designers and kitchen studios with an inspiring range of surfaces and finishes.",
+      "body2": "Visit our showrooms to touch and compare surfaces, and let our team help you bring your vision to life.",
+      "intro": "We support interior designers and kitchen studios with material selection, project consultation and dedicated technical documentation for residential and commercial furnishing projects."
+    }
+  },
+  "productsIndex": {
+    "eyebrow": "Products",
+    "title": "SURFACE FINDER",
+    "subtitle": "",
+    "surfaces": "Surfaces"
+  },
+  "workWithUs": {
+    "eyebrow": "Work with us",
+    "title": "Work with us",
+    "subtitle": "Join a team that shapes spaces and places across Saudi Arabia.",
+    "body1": "ASTOH is a growing, ambitious company that invests heavily in technology, innovation and people.",
+    "body2": "Send your CV to our team and we will be in touch when the right opportunity opens.",
+    "ctaLabel": "Send your CV",
+    "emailLabel": "Careers",
+    "note": "We are always interested in talented people who want to grow with us.",
+    "heroHeading": "Join the ASTOH team!",
+    "heroBody": "We have placed the utmost importance on the talent, creativity and dedication of our employees. We value the contribution made by every individual and offer a stimulating and inclusive work environment."
+  }
+}
