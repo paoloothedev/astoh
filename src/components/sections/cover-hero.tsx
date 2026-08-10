@@ -38,7 +38,7 @@ export function CoverHero({
   const claim = words[active % words.length] ?? "";
 
   return (
-    <section className="relative flex min-h-[100svh] flex-col overflow-hidden">
+    <section className="band-light-text relative flex min-h-[100svh] flex-col overflow-hidden">
       {/* Full-bleed slider */}
       <div className="absolute inset-0 h-full w-full">
         <Swiper
@@ -67,8 +67,8 @@ export function CoverHero({
               />
             </SwiperSlide>
           ))}
-          <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-background/60 via-background/10 to-background/35" />
-          <div className="pointer-events-none absolute inset-x-0 top-0 z-10 h-40 bg-gradient-to-b from-background to-transparent" />
+          <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-black/45 via-black/10 to-black/45" />
+          <div className="pointer-events-none absolute inset-x-0 top-0 z-10 h-40 bg-gradient-to-b from-black/45 to-transparent" />
         </Swiper>
       </div>
 

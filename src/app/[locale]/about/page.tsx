@@ -88,7 +88,7 @@ export default async function AboutPage({
           alt={s.alt}
           flip={s.flip}
           stats={s.stats ?? undefined}
-          className={s.flip ? "border-y border-border/40 bg-[#111111]" : undefined}
+          className={s.flip ? "band-slate border-y border-border/40" : undefined}
         />
       ))}
 

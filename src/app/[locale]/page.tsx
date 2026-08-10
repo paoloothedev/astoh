@@ -152,7 +152,7 @@ export default async function HomePage({
         video={"/videos/brand.mp4"}
         poster="/images/home/big-slabs.webp"
         posterAlt={t("typoImageTitle")}
-        className="border-y border-border/40 bg-[#111111]"
+        className="band-slate border-y border-border/40"
       />
 
       <FramesSection eyebrow={t("categoriesTitle")} title={t("categoriesSubtitle")} tabs={apps} />
@@ -177,7 +177,7 @@ export default async function HomePage({
       <CarouselSection
         eyebrow={t("featuredTitle")}
         title={t("servicesTitle")}
-        className="border-y border-border/40 bg-[#111111]"
+        className="band-slate border-y border-border/40"
       >
         {serviceSlides.map((s) => (
           <ServiceCard

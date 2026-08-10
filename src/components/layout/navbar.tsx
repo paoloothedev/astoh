@@ -206,7 +206,13 @@ export function Navbar() {
     const active = isActiveLink(node.href);
     const base = cn(
       "l-label flex items-center gap-1.5 py-2 transition-colors",
-      active ? "text-primary" : "text-foreground hover:text-primary",
+      overHero
+        ? active
+          ? "text-white"
+          : "text-white/90 hover:text-white"
+        : active
+          ? "text-primary"
+          : "text-foreground hover:text-primary",
     );
 
     if (node.children) {
@@ -243,7 +249,7 @@ export function Navbar() {
         className={cn(
           "fixed inset-x-0 top-0 z-[70] transition-colors duration-500",
           overHero
-            ? "bg-gradient-to-b from-background to-transparent"
+            ? "bg-gradient-to-b from-black/25 to-transparent"
             : "border-b border-border/60 bg-background/90 backdrop-blur-xl",
         )}
       >
@@ -261,10 +267,22 @@ export function Navbar() {
             className="flex shrink-0 items-center gap-2.5"
             onClick={() => setMobileOpen(false)}
           >
-            <span className="flex size-8 items-center justify-center rounded-full border border-foreground/40 bg-primary/10 font-heading text-lg font-semibold text-primary">
+            <span
+              className={cn(
+                "flex size-8 items-center justify-center rounded-full font-heading text-lg font-semibold",
+                overHero
+                  ? "border border-white/40 bg-white/10 text-white"
+                  : "border border-foreground/40 bg-primary/10 text-primary",
+              )}
+            >
               A
             </span>
-            <span className="font-heading text-lg font-semibold tracking-[0.22em] uppercase text-foreground">
+            <span
+              className={cn(
+                "font-heading text-lg font-semibold tracking-[0.22em] uppercase",
+                overHero ? "text-white" : "text-foreground",
+              )}
+            >
               Astoh
             </span>
           </Link>
@@ -291,7 +309,12 @@ export function Navbar() {
                 setSearchOpen(true);
               }}
               aria-label={t("search")}
-              className="inline-flex size-9 items-center justify-center rounded-full border border-foreground/25 text-foreground transition-colors hover:border-primary hover:text-primary"
+              className={cn(
+                "inline-flex size-9 items-center justify-center rounded-full transition-colors",
+                overHero
+                  ? "border border-white/40 text-white hover:border-white/80 hover:text-white"
+                  : "border border-foreground/25 text-foreground hover:border-primary hover:text-primary",
+              )}
             >
               <Search className="size-4" aria-hidden />
             </button>
@@ -300,7 +323,12 @@ export function Navbar() {
               type="button"
               onClick={onLangToggle}
               aria-label={t("language")}
-              className="inline-flex h-9 items-center gap-1.5 rounded-full border border-foreground/25 px-3 text-foreground transition-colors hover:border-primary hover:text-primary"
+              className={cn(
+                "inline-flex h-9 items-center gap-1.5 rounded-full transition-colors",
+                overHero
+                  ? "border border-white/40 px-3 text-white hover:border-white/80 hover:text-white"
+                  : "border border-foreground/25 px-3 text-foreground hover:border-primary hover:text-primary",
+              )}
             >
               <Globe className="size-4" aria-hidden />
               <span className="l-label">{locale === "en" ? "ع" : "EN"}</span>
@@ -310,7 +338,12 @@ export function Navbar() {
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Menu"
-              className="inline-flex size-9 items-center justify-center rounded-full border border-foreground/25 text-foreground transition-colors hover:border-primary hover:text-primary xl:hidden"
+              className={cn(
+                "inline-flex size-9 items-center justify-center rounded-full transition-colors xl:hidden",
+                overHero
+                  ? "border border-white/40 text-white hover:border-white/80 hover:text-white"
+                  : "border border-foreground/25 text-foreground hover:border-primary hover:text-primary",
+              )}
             >
               <Menu className="size-4" aria-hidden />
             </button>

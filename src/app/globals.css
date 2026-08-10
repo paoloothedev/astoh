@@ -140,41 +140,70 @@ html.lenis-smooth {
 
 :root,
 .dark {
-  --background: oklch(0.16 0 0);
-  --foreground: oklch(0.96 0 0);
-  --card: oklch(0.21 0 0);
-  --card-foreground: oklch(0.96 0 0);
-  --popover: oklch(0.23 0 0);
-  --popover-foreground: oklch(0.96 0 0);
-  --primary: oklch(0.95 0 0);
-  --primary-foreground: oklch(0.18 0 0);
-  --secondary: oklch(0.27 0 0);
-  --secondary-foreground: oklch(0.96 0 0);
-  --muted: oklch(0.24 0 0);
-  --muted-foreground: oklch(0.7 0 0);
-  --accent: oklch(0.3 0 0);
-  --accent-foreground: oklch(0.96 0 0);
+  --background: #ffffff;
+  --foreground: #53606a;
+  --card: #f3f7f8;
+  --card-foreground: #53606a;
+  --popover: #ffffff;
+  --popover-foreground: #53606a;
+  --primary: #53606a;
+  --primary-foreground: #ffffff;
+  --secondary: #f3f7f8;
+  --secondary-foreground: #53606a;
+  --muted: #f3f7f8;
+  --muted-foreground: #6b7781;
+  --accent: #eef3f4;
+  --accent-foreground: #53606a;
   --destructive: oklch(0.56 0.19 26);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 14%);
-  --ring: oklch(0.9 0 0 / 40%);
-  --chart-1: oklch(0.85 0 0);
-  --chart-2: oklch(0.6 0 0);
-  --chart-3: oklch(0.4 0 0);
-  --chart-4: oklch(0.3 0 0);
-  --chart-5: oklch(0.22 0 0);
+  --border: #c2c7cc;
+  --input: #c2c7cc;
+  --ring: oklch(0.45 0.04 233 / 40%);
+  --chart-1: #53606a;
+  --chart-2: #7a8791;
+  --chart-3: #c2c7cc;
+  --chart-4: #94a0aa;
+  --chart-5: #6b7781;
   --radius: 0.7rem;
-  --sidebar: oklch(0.19 0 0);
-  --sidebar-foreground: oklch(0.96 0 0);
-  --sidebar-primary: oklch(0.95 0 0);
-  --sidebar-primary-foreground: oklch(0.18 0 0);
-  --sidebar-accent: oklch(0.27 0 0);
-  --sidebar-accent-foreground: oklch(0.96 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.9 0 0 / 40%);
+  --sidebar: #f3f7f8;
+  --sidebar-foreground: #53606a;
+  --sidebar-primary: #53606a;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eef3f4;
+  --sidebar-accent-foreground: #53606a;
+  --sidebar-border: #c2c7cc;
+  --sidebar-ring: oklch(0.45 0.04 233 / 40%);
   --silestone: #c8102e;
   --dekton: #2a7590;
   --laminam: #1f6b4f;
+}
+
+/* White-on-slate token scope: forces foreground/primary/border to white-based
+   tones for content sitting on dark photographic scrims or slate bands.
+   `.band-slate` paints the SLATE background; `.band-light-text` does not. */
+.band-slate,
+.band-light-text {
+  --foreground: #ffffff;
+  --background: #53606a;
+  --card: #46515c;
+  --card-foreground: #ffffff;
+  --muted: #46515c;
+  --muted-foreground: rgba(255, 255, 255, 0.72);
+  --secondary: #46515c;
+  --secondary-foreground: #ffffff;
+  --accent: #46515c;
+  --accent-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #53606a;
+  --border: rgba(255, 255, 255, 0.2);
+  --input: rgba(255, 255, 255, 0.3);
+  --ring: rgba(255, 255, 255, 0.5);
+}
+.band-slate {
+  background-color: #53606a;
+  color: #ffffff;
+}
+.band-light-text {
+  color: #ffffff;
 }
 
 @layer base {
@@ -227,8 +256,8 @@ html[lang="ar"] [class*="l-body-"] {
   }
   .bg-grid {
     background-image:
-      linear-gradient(to right, oklch(1 0 0 / 4%) 1px, transparent 1px),
-      linear-gradient(to bottom, oklch(1 0 0 / 4%) 1px, transparent 1px);
+      linear-gradient(to right, oklch(0.45 0.04 233 / 8%) 1px, transparent 1px),
+      linear-gradient(to bottom, oklch(0.45 0.04 233 / 8%) 1px, transparent 1px);
     background-size: 56px 56px;
   }
 

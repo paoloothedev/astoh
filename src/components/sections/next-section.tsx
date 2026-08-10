@@ -20,7 +20,7 @@ export function NextSection({
   href: string;
 }) {
   return (
-    <section className="relative overflow-hidden">
+    <section className="band-light-text relative overflow-hidden">
       <Link
         href={href}
         className="group relative block min-h-[60vh] w-full"
@@ -33,7 +33,7 @@ export function NextSection({
           sizes="100vw"
           className="object-cover transition-transform duration-[1.4s] ease-out group-hover:scale-105"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-background/10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/25 to-black/10" />
         <div className="relative mx-auto flex min-h-[60vh] w-full max-w-7xl flex-col justify-end px-4 pb-14 pt-32 sm:px-6 lg:px-8">
           <Reveal>
             {eyebrow ? (
