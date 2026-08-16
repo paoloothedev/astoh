@@ -45,7 +45,7 @@ export async function Footer() {
   ];
 
   return (
-    <footer className="band-slate border-t border-border/60">
+    <footer className="band-slate">
       <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <div className="grid gap-14 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1.2fr]">
           <div>

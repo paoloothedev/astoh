@@ -23,7 +23,7 @@ export async function EffectIndex({
             <Link
               href={`/effects/${effect.slug}`}
               className="group relative block aspect-[4/5] overflow-hidden border border-border/60 bg-card"
-              data-cursor=""
+              data-cursor="discover"
             >
               <Image
                 src={effect.image}

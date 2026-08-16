@@ -23,7 +23,7 @@ export function ImageFull({
               "relative w-full overflow-hidden bg-card",
               aspect,
             )}
-            data-cursor=""
+            data-cursor="discover"
           >
             <Image
               src={image}

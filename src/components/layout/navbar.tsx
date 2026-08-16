@@ -382,7 +382,6 @@ export function Navbar() {
                             href="/products"
                             onClick={closeMenu}
                             className="group relative block aspect-[16/9] overflow-hidden border border-border/60"
-                            data-cursor=""
                           >
                             <Image
                               src={child.image.src}

@@ -24,7 +24,7 @@ export async function ApplicationIndex({
             <Link
               href={`/applications/${app.slug}`}
               className="group relative block aspect-[3/4] overflow-hidden border border-border/60 bg-card"
-              data-cursor=""
+              data-cursor="discover"
             >
               <Image
                 src={app.image}

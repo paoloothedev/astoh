@@ -21,7 +21,7 @@ export async function NewsIndex({
           <Link
             href={`/news/${article.slug}`}
             className="group block outline-none"
-            data-cursor=""
+            data-cursor="discover"
           >
             <div className="relative aspect-[1/1] overflow-hidden bg-card">
               <Image

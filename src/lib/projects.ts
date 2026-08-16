@@ -49,6 +49,34 @@ export const projects: Project[] = [
     categoryKey: "p6Category",
     image: "/images/products/noir-desir.webp",
   },
+  {
+    slug: "novotel-hotel",
+    titleKey: "p7Title",
+    locationKey: "p7Location",
+    categoryKey: "p7Category",
+    image: "/images/home/countertop.webp",
+  },
+  {
+    slug: "roshn-garden-villas",
+    titleKey: "p8Title",
+    locationKey: "p8Location",
+    categoryKey: "p8Category",
+    image: "/images/home/big-slabs.webp",
+  },
+  {
+    slug: "sedra-2-offices",
+    titleKey: "p9Title",
+    locationKey: "p9Location",
+    categoryKey: "p9Category",
+    image: "/images/home/vanities.webp",
+  },
+  {
+    slug: "king-salman-park",
+    titleKey: "p10Title",
+    locationKey: "p10Location",
+    categoryKey: "p10Category",
+    image: "/images/products/statuarietto.webp",
+  },
 ];
 
 export function getProject(slug: string) {

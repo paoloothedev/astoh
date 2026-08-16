@@ -24,7 +24,7 @@ export async function CollectionIndex({
             <Link
               href={`/collections/${collection.slug}`}
               className="group block outline-none"
-              data-cursor=""
+              data-cursor="discover"
             >
               <div className="relative aspect-[3/4] overflow-hidden border border-border/60 bg-card">
                 <Image

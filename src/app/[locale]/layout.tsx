@@ -9,6 +9,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/sonner";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
+import { FooterReveal } from "@/components/layout/footer-reveal";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { CustomCursor } from "@/components/layout/custom-cursor";
 import { SmoothScrollProvider } from "@/components/motion/smooth-scroll";
@@ -92,9 +93,13 @@ export default async function LocaleLayout({
         <NextIntlClientProvider messages={messages}>
           <TooltipProvider delay={200}>
             <SmoothScrollProvider>
-              <Navbar />
-              <main className="flex-1">{children}</main>
-              <Footer />
+              <div className="main__wrapper">
+                <Navbar />
+                <main className="flex-1">{children}</main>
+              </div>
+              <FooterReveal>
+                <Footer />
+              </FooterReveal>
               <WhatsAppButton />
               <CustomCursor />
               <Toaster position="bottom-right" richColors />

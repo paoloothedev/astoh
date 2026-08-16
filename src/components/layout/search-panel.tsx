@@ -78,7 +78,6 @@ export function SearchPanel({
             href={`/products/${p.slug}`}
             onClick={onClose}
             className="group flex items-center gap-4 py-4"
-            data-cursor=""
           >
             <div className="relative aspect-square w-16 shrink-0 overflow-hidden">
               <Image

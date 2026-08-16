@@ -49,7 +49,7 @@ export function ServiceCard({
     <Link
       href={href}
       className={cn("group block outline-none", className)}
-      data-cursor=""
+      data-cursor="discover"
     >
       {inner}
     </Link>

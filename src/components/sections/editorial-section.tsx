@@ -24,7 +24,7 @@ export function EditorialSection({
     <section className={cn("overflow-hidden py-24 sm:py-32", className)}>
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:px-8">
         <Reveal className={cn(flip && "lg:order-2")}>
-          <div className="relative aspect-[3/4] overflow-hidden bg-card" data-cursor="">
+          <div className="relative aspect-[3/4] overflow-hidden bg-card" data-cursor="discover">
             <Image
               src={image}
               alt={alt}

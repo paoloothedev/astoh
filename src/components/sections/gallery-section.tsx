@@ -30,7 +30,7 @@ export function GallerySection({
             >
               <div
                 className="relative h-full min-h-[14rem] w-full overflow-hidden bg-card"
-                data-cursor=""
+                data-cursor="gallery"
               >
                 <Image
                   src={img.image}

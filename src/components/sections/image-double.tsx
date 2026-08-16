@@ -92,7 +92,7 @@ export function ImageDouble({
                   "relative aspect-[3/4] overflow-hidden",
                   mediaClassName,
                 )}
-                data-cursor=""
+                data-cursor="discover"
               >
                 <motion.div
                   style={{ y }}
@@ -113,7 +113,7 @@ export function ImageDouble({
             <div className="lg:col-span-5">
               <Reveal delay={0.1}>
                 {mediaSecondary ? (
-                  <div className="relative aspect-[3/4] overflow-hidden" data-cursor="">
+                  <div className="relative aspect-[3/4] overflow-hidden" data-cursor="discover">
                     <motion.div
                       style={{ y }}
                       className="absolute -inset-y-[10%] inset-x-0"
@@ -149,7 +149,7 @@ export function ImageDouble({
               "relative aspect-[3/4] overflow-hidden",
               mediaClassName,
             )}
-            data-cursor=""
+            data-cursor="discover"
           >
             <motion.div style={{ y }} className="absolute -inset-y-[10%] inset-x-0">
               <Image

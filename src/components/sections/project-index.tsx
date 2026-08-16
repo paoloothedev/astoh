@@ -21,7 +21,7 @@ export async function ProjectIndex({
           <Link
             href="/projects"
             className="group block outline-none"
-            data-cursor=""
+            data-cursor="discover"
           >
             <div className="relative aspect-[3/2] overflow-hidden border border-border/60 bg-card">
               <Image

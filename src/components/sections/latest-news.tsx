@@ -62,7 +62,7 @@ export function LatestNews({
               <Link
                 href={item.href ?? "#"}
                 className="group grid gap-6 outline-none sm:grid-cols-[1fr_1fr]"
-                data-cursor=""
+                data-cursor="discover"
               >
                 <div className="relative aspect-[1/1] overflow-hidden bg-card">
                   {item.image ? (

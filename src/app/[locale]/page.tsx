@@ -70,9 +70,14 @@ export default async function HomePage({
       cta: { label: t("bigSlabsTitle"), href: "/collections" },
     },
     {
-      image: "/images/about/vision.webp",
-      alt: t("aboutCta"),
-      cta: { label: t("aboutCta"), href: "/about" },
+      image: "/images/home/showroom-lifestyle.webp",
+      alt: t("showroomLifestyleTitle"),
+      cta: { label: t("showroomLifestyleTitle"), href: "/locations-and-showrooms" },
+    },
+    {
+      image: "/images/home/seasonal-campaign.webp",
+      alt: t("seasonalCampaignTitle"),
+      cta: { label: t("seasonalCampaignTitle"), href: "/products" },
     },
   ];
 
@@ -172,13 +177,10 @@ export default async function HomePage({
             {t("aboutCta")}
           </CtaButton>
         }
+        className="band-slate border-y border-border/40"
       />
 
-      <CarouselSection
-        eyebrow={t("featuredTitle")}
-        title={t("servicesTitle")}
-        className="band-slate border-y border-border/40"
-      >
+      <CarouselSection eyebrow={t("featuredTitle")} title={t("servicesTitle")}>
         {serviceSlides.map((s) => (
           <ServiceCard
             key={s.title}

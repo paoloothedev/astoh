@@ -206,6 +206,40 @@ html.lenis-smooth {
   color: #ffffff;
 }
 
+/* Footer reveal (reference .main__wrapper / .footer stack, fitted to ASTOH) */
+.main__wrapper {
+  position: relative;
+  z-index: 1;
+  background: #ffffff;
+  min-height: 100vh;
+  padding-bottom: max(128px, min(160px, 8.3333333333vw));
+}
+.main__wrapper:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  box-shadow: 0px 9px 22px 5px rgba(0, 0, 0, 0.15);
+}
+.footer-reveal {
+  position: relative;
+  z-index: 0;
+  background: #53606a;
+  color: #ffffff;
+  min-height: max(480px, min(546px, 29vw));
+}
+.footer-reveal:after {
+  content: "";
+  background: #53606a;
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 20vh;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
@@ -245,6 +279,33 @@ html[lang="ar"] [class*="l-display-"],
 html[lang="ar"] [class*="l-label"],
 html[lang="ar"] [class*="l-body-"] {
   letter-spacing: 0;
+}
+/* Arabic: increase line-height for display scales to prevent glyph clipping */
+html[lang="ar"] .l-display-1,
+html[lang="ar"] .l-display-2,
+html[lang="ar"] .l-display-3,
+html[lang="ar"] .l-display-4 {
+  line-height: 125%;
+}
+html[lang="ar"] .l-display-5,
+html[lang="ar"] .l-display-6,
+html[lang="ar"] .l-display-7,
+html[lang="ar"] .l-display-8 {
+  line-height: 130%;
+}
+/* Arabic: give labels/body a touch more breathing room under the baseline */
+html[lang="ar"] .l-label,
+html[lang="ar"] .l-label-1,
+html[lang="ar"] .l-label-2,
+html[lang="ar"] .l-label-3,
+html[lang="ar"] .l-label-4,
+html[lang="ar"] .l-label-5,
+html[lang="ar"] .l-label-6 {
+  line-height: 130%;
+}
+html[lang="ar"] .l-body-2,
+html[lang="ar"] .l-body-3 {
+  line-height: 160%;
 }
 
 @layer utilities {
@@ -396,6 +457,55 @@ html[lang="ar"] [class*="l-body-"] {
   html.l-cursor,
   html.l-cursor * {
     cursor: none !important;
+  }
+
+  .l-cursor__inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    background: rgba(0, 0, 0, 0.3);
+  }
+
+  .l-cursor__link,
+  .l-cursor__expand {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 4px;
+    color: #fff;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s cubic-bezier(0, 0.97, 0.43, 1);
+  }
+
+  .l-cursor__link span,
+  .l-cursor__expand span {
+    font-size: 14px;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .l-cursor__expand svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .l-cursor__inner._link-hover,
+  .l-cursor__inner._expand-hover {
+    backdrop-filter: blur(3px);
+  }
+
+  .l-cursor__inner._link-hover .l-cursor__link {
+    opacity: 1;
+  }
+
+  .l-cursor__inner._expand-hover .l-cursor__expand {
+    opacity: 1;
   }
 
   /* Swiper dark-friendly overrides */

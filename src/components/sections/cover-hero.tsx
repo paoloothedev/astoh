@@ -127,7 +127,6 @@ export function CoverHero({
                           ? "border-white/80 opacity-100"
                           : "border-white/20 opacity-50 hover:opacity-80",
                       )}
-                      data-cursor=""
                     >
                       <Image src={s.image} alt="" fill sizes="160px" className="object-cover" />
                     </div>

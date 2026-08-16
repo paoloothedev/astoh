@@ -28,7 +28,7 @@ export async function ProductCard({
       <Link
         href={`/products/${product.slug}`}
         className={cn("group block outline-none", className)}
-        data-cursor=""
+        data-cursor="discover"
       >
         <div className="relative aspect-[3/4] overflow-hidden bg-card">
           <Image
@@ -58,7 +58,7 @@ export async function ProductCard({
     <Link
       href={`/products/${product.slug}`}
       className={cn("group block outline-none", className)}
-      data-cursor=""
+      data-cursor="discover"
     >
       <div className="relative aspect-[1/2] overflow-hidden border border-border/60 bg-card">
         <Image

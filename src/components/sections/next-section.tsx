@@ -24,7 +24,7 @@ export function NextSection({
       <Link
         href={href}
         className="group relative block min-h-[60vh] w-full"
-        data-cursor=""
+        data-cursor="discover"
       >
         <Image
           src={image}

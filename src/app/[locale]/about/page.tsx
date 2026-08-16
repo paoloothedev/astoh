@@ -96,6 +96,7 @@ export default async function AboutPage({
         title={ht("ctaTitle")}
         subtitle={ht("ctaSubtitle")}
         action={<CtaButton href="/contact-us">{ht("ctaButton")}</CtaButton>}
+        className="band-slate"
       />
     </>
   );

@@ -46,7 +46,7 @@ export function DownloadSection({
               <a
                 href="#"
                 className="group flex flex-wrap items-center justify-between gap-4 border-b border-border/60 py-6"
-                data-cursor=""
+                data-cursor="discover"
               >
                 <div>
                   <h3 className="font-heading text-lg font-medium transition-colors group-hover:text-primary sm:text-xl">

@@ -14,6 +14,9 @@ export type Product = {
   image: string;
   finish: ProductFinish;
   mitredEdge: boolean;
+  thickness?: string;
+  country?: string;
+  certifications?: string;
 };
 
 export const products: Product[] = [
@@ -26,13 +29,9 @@ export const products: Product[] = [
   { slug: "venato", nameKey: "venato", descriptionKey: "venato", image: "/images/products/venato.webp", finish: "polishedSoft", mitredEdge: true },
   { slug: "nero-a-spacco", nameKey: "neroaSpacco", descriptionKey: "neroaSpacco", image: "/images/products/nero-a-spacco.webp", finish: "matt", mitredEdge: true },
   { slug: "bianco-a-spacco", nameKey: "biancoaSpacco", descriptionKey: "biancoaSpacco", image: "/images/products/bianco-a-spacco.webp", finish: "matt", mitredEdge: true },
-  { slug: "pietra-di-savoia-grigia", nameKey: "grigia", descriptionKey: "grigia", image: "/images/products/pietra-di-savoia-grigia.webp", finish: "matt", mitredEdge: true },
-  { slug: "pietra-di-savoia-antracite", nameKey: "antracite", descriptionKey: "antracite", image: "/images/products/pietra-di-savoia-antracite.webp", finish: "matt", mitredEdge: true },
-  { slug: "michelangelo", nameKey: "michelangelo", descriptionKey: "michelangelo", image: "/images/products/michelangelo.webp", finish: "polishedSoft", mitredEdge: true },
-  { slug: "pietra-grey", nameKey: "grey", descriptionKey: "grey", image: "/images/products/pietra-grey.webp", finish: "polishedMatt", mitredEdge: true },
-  { slug: "bianco-lasa", nameKey: "biancoLasa", descriptionKey: "biancoLasa", image: "/images/products/bianco-lasa.webp", finish: "polished", mitredEdge: true },
-  { slug: "bianco-assoluto", nameKey: "assoluto", descriptionKey: "assoluto", image: "/images/products/bianco-assoluto.webp", finish: "polished", mitredEdge: true },
-  { slug: "diamind-cream", nameKey: "diamind", descriptionKey: "diamind", image: "/images/products/diamind-cream.webp", finish: "matt", mitredEdge: true },
+{ slug: "pietra-di-savoia-grigia", nameKey: "grigia", descriptionKey: "grigia", image: "/images/products/pietra-di-savoia-grigia.webp", finish: "matt", mitredEdge: true, thickness: "12 MM", country: "Italy", certifications: "NSF (food safety)" },
+  { slug: "pietra-di-savoia-antracite", nameKey: "antracite", descriptionKey: "antracite", image: "/images/products/pietra-di-savoia-antracite.webp", finish: "matt", mitredEdge: true, thickness: "12 MM", country: "Italy", certifications: "NSF (food safety)" },
+  { slug: "diamind-cream", nameKey: "diamind", descriptionKey: "diamind", image: "/images/products/diamind-cream.webp", finish: "matt", mitredEdge: true, thickness: "12 MM", country: "Italy", certifications: "NSF (food safety)" },
   { slug: "cristallo-gold", nameKey: "gold", descriptionKey: "gold", image: "/images/products/cristallo-gold.webp", finish: "soft", mitredEdge: true },
 ];
 
