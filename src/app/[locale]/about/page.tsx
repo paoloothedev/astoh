@@ -41,7 +41,7 @@ export default async function AboutPage({
       eyebrow: t("why"),
       title: t("found"),
       body: null as string | null,
-      image: "/images/about/why.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2023/09/People3-768x1024.jpg",
       alt: "ASTOH",
       flip: false,
       stats: null as typeof stats | null,
@@ -50,7 +50,7 @@ export default async function AboutPage({
       eyebrow: t("vision"),
       title: t("vision"),
       body: t("visionDescription"),
-      image: "/images/about/vision.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2023/09/Laminam_HQ-768x1024.jpg",
       alt: "ASTOH Vision",
       flip: true,
       stats,
@@ -59,7 +59,7 @@ export default async function AboutPage({
       eyebrow: t("focus"),
       title: t("focus"),
       body: t("focusDescription"),
-      image: "/images/about/focus.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2023/09/People4-768x1024.jpg",
       alt: "ASTOH Focus",
       flip: false,
       stats: null,
@@ -70,12 +70,15 @@ export default async function AboutPage({
     <>
       <Hero
         title={t("title")}
-        image="/images/about/why.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/People_2.jpg"
         imageAlt={t("title")}
         imagePriority
         heading={t("heroHeading")}
       >
         <p className="l-body-2 text-muted-foreground">{t("heroBody")}</p>
+        <p className="mt-4 border-s border-primary/50 ps-4 text-sm text-foreground/80">
+          {t("distributorLine")}
+        </p>
       </Hero>
 
       {sections.map((s) => (

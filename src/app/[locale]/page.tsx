@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
-import { homeFeatureds, products } from "@/lib/products";
+import { collections, getCollectionProducts } from "@/lib/collections";
 import { CoverHero, type CoverSlide } from "@/components/sections/cover-hero";
 import { TypoSection } from "@/components/sections/typo-section";
 import { TypoImageSm } from "@/components/sections/typo-image-sm";
 import { ImageDouble } from "@/components/sections/image-double";
-import { FramesSection, type FrameCard } from "@/components/sections/frames-section";
+import { FramesSection } from "@/components/sections/frames-section";
 import { CarouselSection } from "@/components/sections/carousel-section";
+import { BrandStrip } from "@/components/sections/brand-strip";
 import { LatestNews, type NewsItem } from "@/components/sections/latest-news";
 import { CtaButton } from "@/components/ui/cta-button";
 import { ServiceCard } from "@/components/service-card";
@@ -34,8 +35,7 @@ export default async function HomePage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("home");
-  const pt = await getTranslations("products");
-  const ft = await getTranslations("product.finish");
+  const ct = await getTranslations("collections");
 
   const stats = [
     { value: t("statSinceValue"), label: t("statSince") },
@@ -43,75 +43,72 @@ export default async function HomePage({
     { value: t("statWorkforceValue"), label: t("statWorkforce") },
   ];
 
-  const toFrameCard = (slug: string): FrameCard => {
-    const p = products.find((x) => x.slug === slug);
-    return {
-      slug: p?.slug ?? slug,
-      image: p?.image ?? "/images/home/big-slabs.webp",
-      title: pt(`${p?.nameKey ?? slug}.name`),
-      meta: ft(p?.finish ?? "matt"),
-    };
-  };
-
   const coverSlides: CoverSlide[] = [
     {
-      image: "/images/home/countertop.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2026/07/Laminam_Kinobi_01_Kuri_Sugi_Pietra-di-Gre-Fine_Living-768x1080.jpg",
       alt: t("countertopsTitle"),
       cta: { label: t("countertopsTitle"), href: "/applications/kitchen-worktops" },
     },
     {
-      image: "/images/home/vanities.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2026/07/Laminam_RARE_05_Pietra-di-Gre-Fine_Pietra-di-Gre_part_4-768x1080.jpg",
       alt: t("vanitiesTitle"),
       cta: { label: t("vanitiesTitle"), href: "/products" },
     },
     {
-      image: "/images/home/big-slabs.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2024/09/Laminam_Slate_02-Burgundi_Part_B_Anteprima-01-768x1080.jpg",
       alt: t("bigSlabsTitle"),
       cta: { label: t("bigSlabsTitle"), href: "/collections" },
     },
     {
-      image: "/images/home/showroom-lifestyle.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2024/04/Laminam_Gemini_05-Acero_FloraLuce-768x1080.jpg",
       alt: t("showroomLifestyleTitle"),
       cta: { label: t("showroomLifestyleTitle"), href: "/locations-and-showrooms" },
     },
     {
-      image: "/images/home/seasonal-campaign.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2026/02/home_page_spotTV-senza-emittenti-768x1080.jpg",
       alt: t("seasonalCampaignTitle"),
       cta: { label: t("seasonalCampaignTitle"), href: "/products" },
     },
   ];
 
-  const apps = [
-    { id: "worktops", label: t("appKitchenWorktops"), cards: products.slice(0, 5).map((p) => toFrameCard(p.slug)) },
-    { id: "flooring", label: t("appFlooring"), cards: products.slice(5, 11).map((p) => toFrameCard(p.slug)) },
-    { id: "cladding", label: t("appWallCladding"), cards: homeFeatureds.map((p) => toFrameCard(p.slug)) },
-    { id: "slabs", label: t("appBigSlabs"), cards: products.slice(11, 17).map((p) => toFrameCard(p.slug)) },
-  ];
+  const collectionTabs = collections.map((c) => ({
+    id: c.slug,
+    label: ct(`${c.nameKey}.name`),
+    cards: [
+      {
+        slug: c.slug,
+        image: c.image,
+        title: ct(`${c.nameKey}.name`),
+        meta: `${getCollectionProducts(c).length} ${ct("count")}`,
+        href: `/collections/${c.slug}`,
+      },
+    ],
+  }));
 
   const serviceSlides = [
     {
-      image: "/images/home/countertop.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2023/09/Restaurant-ShefTerrace-Ukraine12.jpg",
       alt: t("countertopsTitle"),
       title: t("countertopsTitle"),
       body: t("countertopsDesc"),
       href: "/applications/kitchen-worktops",
     },
     {
-      image: "/images/home/vanities.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2023/08/Diamond_Onice_Grigio_render-1024x1321.jpg",
       alt: t("vanitiesTitle"),
       title: t("vanitiesTitle"),
       body: t("vanitiesDesc"),
       href: "/products",
     },
     {
-      image: "/images/home/big-slabs.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2023/10/Flooring_Laminam.jpg",
       alt: t("bigSlabsTitle"),
       title: t("bigSlabsTitle"),
       body: t("bigSlabsDesc"),
       href: "/collections",
     },
     {
-      image: "/images/about/focus.webp",
+      image: "https://www.laminam.com/wp-content/uploads/2023/09/People_2.jpg",
       alt: t("whyTitle"),
       title: t("whyTitle"),
       body: t("featuredSubtitle"),
@@ -120,10 +117,10 @@ export default async function HomePage({
   ];
 
   const newsItems: NewsItem[] = [
-    { title: t("newsItem1Title"), image: "/images/home/countertop.webp", tag: t("newsTag"), date: t("newsItem1Date") },
-    { title: t("newsItem2Title"), image: "/images/home/big-slabs.webp", tag: t("newsTag"), date: t("newsItem2Date") },
-    { title: t("newsItem3Title"), image: "/images/home/vanities.webp", tag: t("newsTag"), date: t("newsItem3Date") },
-    { title: t("newsItem4Title"), image: "/images/about/why.webp", tag: t("newsTag"), date: t("newsItem4Date") },
+    { title: t("newsItem1Title"), image: "https://www.laminam.com/wp-content/uploads/2025/03/WebSite_SaveTheDate_SDM25_1200x1200px_su.jpg", tag: t("newsTag"), date: t("newsItem1Date") },
+    { title: t("newsItem2Title"), image: "https://www.laminam.com/wp-content/uploads/2023/09/template-Magazine-4-1.jpg", tag: t("newsTag"), date: t("newsItem2Date") },
+    { title: t("newsItem3Title"), image: "https://www.laminam.com/wp-content/uploads/2023/08/referenze-layout-1.jpg", tag: t("newsTag"), date: t("newsItem3Date") },
+    { title: t("newsItem4Title"), image: "https://www.laminam.com/wp-content/uploads/2022/03/template-headers3.jpg", tag: t("newsTag"), date: t("newsItem4Date") },
   ];
 
   return (
@@ -155,21 +152,21 @@ export default async function HomePage({
           </CtaButton>
         }
         video={"/videos/brand.mp4"}
-        poster="/images/home/big-slabs.webp"
+        poster="https://www.laminam.com/wp-content/uploads/2023/10/Flooring_Laminam.jpg"
         posterAlt={t("typoImageTitle")}
         className="band-slate border-y border-border/40"
       />
 
-      <FramesSection eyebrow={t("categoriesTitle")} title={t("categoriesSubtitle")} tabs={apps} />
+      <FramesSection eyebrow={t("categoriesTitle")} title={t("categoriesSubtitle")} tabs={collectionTabs} />
 
       <ImageDouble
         eyebrow={t("whyTitle")}
         title={t("whyText")}
         heading={t("whyTitle")}
         body={t("featuredSubtitle")}
-        image="/images/about/why.webp"
+        image="https://www.laminam.com/wp-content/uploads/2025/07/Faraone_Ninfa_Gres_00106-R-1-1024x1365.jpg"
         alt={t("whyTitle")}
-        mediaSecondary="/images/home/big-slabs.webp"
+        mediaSecondary="https://www.laminam.com/wp-content/uploads/2023/10/Flooring_Laminam.jpg"
         mediaSecondaryAlt={t("bigSlabsTitle")}
         stats={stats}
         action={
@@ -192,6 +189,8 @@ export default async function HomePage({
           />
         ))}
       </CarouselSection>
+
+      <BrandStrip className="band-slate border-y border-border/40" />
 
       <LatestNews
         title={t("newsTitle")}

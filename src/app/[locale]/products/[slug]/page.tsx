@@ -9,6 +9,7 @@ import {
   Check,
   Flame,
   Shield,
+  BadgeCheck,
   Sparkles,
   Droplets,
   Ruler,
@@ -64,12 +65,13 @@ export default async function ProductPage({
   const t = await getTranslations("product");
   const pt = await getTranslations("products");
   const ft = await getTranslations("product.finish");
+  const bt = await getTranslations("brand");
   const related = getRelatedProducts(slug);
 
   const infoRows = [
-    { icon: Ruler, label: t("thickness"), value: t("thicknessValue") },
-    { icon: Factory, label: t("madeIn"), value: t("madeInValue") },
-    { icon: Scan, label: t("dimensions"), value: t("dimensionsValue") },
+    { icon: Ruler, label: t("thickness"), value: product.thickness ?? t("thicknessValue") },
+    { icon: Factory, label: t("madeIn"), value: product.country ?? t("madeInValue") },
+    { icon: Scan, label: t("dimensions"), value: product.dimensions ?? t("dimensionsValue") },
     { icon: Paintbrush, label: t("finished"), value: ft(product.finish) },
   ];
 
@@ -78,6 +80,14 @@ export default async function ProductPage({
       icon: CornerUpRight,
       label: t("mitredEdge"),
       value: t("mitredEdgeValue"),
+    });
+  }
+
+  if (product.certifications) {
+    infoRows.push({
+      icon: BadgeCheck,
+      label: t("certifications"),
+      value: product.certifications,
     });
   }
 
@@ -119,7 +129,9 @@ export default async function ProductPage({
             <div className="lg:col-span-7">
               <Reveal delay={0.05}>
                 <p className="l-label text-muted-foreground">
-                  {ft(product.finish)} · {t("madeInValue")}
+                  {bt("laminam")} <span className="text-border">·</span>{" "}
+                  {bt("madeInItaly")} <span className="text-border">·</span>{" "}
+                  {ft(product.finish)}
                 </p>
                 <h1 className="mt-4 font-heading text-4xl font-medium text-balance sm:text-5xl lg:text-6xl">
                   {productName}

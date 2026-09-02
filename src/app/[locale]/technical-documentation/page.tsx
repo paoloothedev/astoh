@@ -34,6 +34,7 @@ export default async function TechnicalDocsPage({
   const items = downloads.map((d) => ({
     title: t(d.titleKey),
     file: t(d.fileKey),
+    href: d.href,
     format: d.format,
     size: d.size,
   }));

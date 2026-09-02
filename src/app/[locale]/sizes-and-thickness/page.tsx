@@ -34,7 +34,7 @@ export default async function SizesPage({
     <>
       <Hero
         title={t("title")}
-        image="/images/home/big-slabs.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Spessori_LAminam-1024x1321.jpg"
         imageAlt={t("title")}
         imagePriority
       >
@@ -44,7 +44,7 @@ export default async function SizesPage({
         eyebrow={t("eyebrow")}
         title={t("title")}
         body={`${t("body1")}\n\n${t("body2")}`}
-        image="/images/home/big-slabs.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Spessori_LAminam-1024x1321.jpg"
         alt={t("title")}
       />
       <RecallSection

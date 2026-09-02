@@ -19,6 +19,7 @@ export async function ProductCard({
 }) {
   const t = await getTranslations("products");
   const ft = await getTranslations("product.finish");
+  const bt = await getTranslations("brand");
 
   const name = t(`${product.nameKey}.name`);
   const finish = ft(product.finish);
@@ -41,7 +42,9 @@ export async function ProductCard({
           />
         </div>
         <div className="mt-4">
-          <p className="l-label text-muted-foreground">{finish}</p>
+          <p className="l-label text-muted-foreground">
+            {bt("laminam")} <span className="text-border">·</span> {finish}
+          </p>
           <h3 className="mt-1.5 flex items-center justify-between gap-3 font-heading text-lg font-medium transition-colors group-hover:text-primary">
             {name}
             <ArrowUpRight
@@ -74,7 +77,9 @@ export async function ProductCard({
         <h3 className="l-label-3 text-balance transition-colors group-hover:text-primary">
           {name}
         </h3>
-        <p className="l-body-3 mt-1 text-muted-foreground">{finish}</p>
+        <p className="l-body-3 mt-1 text-muted-foreground">
+          {bt("laminam")} <span className="text-border">·</span> {finish}
+        </p>
       </div>
     </Link>
   );

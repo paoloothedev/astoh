@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 export type DownloadEntry = {
   title: string;
   file: string;
+  href: string;
   format: string;
   size: string;
 };
@@ -44,7 +45,10 @@ export function DownloadSection({
           {items.map((item, i) => (
             <Reveal key={item.title} delay={i * 0.05}>
               <a
-                href="#"
+                href={item.href}
+                download
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group flex flex-wrap items-center justify-between gap-4 border-b border-border/60 py-6"
                 data-cursor="discover"
               >

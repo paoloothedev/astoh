@@ -34,7 +34,7 @@ export default async function ApplicationsPage({
     <>
       <Hero
         title={t("title")}
-        image="/images/home/countertop.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Restaurant-ShefTerrace-Ukraine12.jpg"
         imageAlt={t("title")}
         imagePriority
         heading={t("heroHeading")}

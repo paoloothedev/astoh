@@ -35,7 +35,7 @@ export default async function ServicesArchitectsPage({
         title={t("title")}
         intro={t("intro")}
         introAlign="left"
-        image="/images/home/countertop.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/servizi-per-architetti-1-2048x1152.jpg"
         imageAlt={t("title")}
         imageAspect="16-9"
         imageFull
@@ -45,7 +45,7 @@ export default async function ServicesArchitectsPage({
         eyebrow={t("eyebrow")}
         title={t("title")}
         body={`${t("body1")}\n\n${t("body2")}`}
-        image="/images/home/countertop.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/servizi-per-architetti-1-2048x1152.jpg"
         alt={t("title")}
       />
       <RecallSection

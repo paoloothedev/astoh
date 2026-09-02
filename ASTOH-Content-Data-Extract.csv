@@ -1,0 +1,136 @@
+ASTOH Content Data Extract
+===========================
+Generated from: Astoh PreQ.3.30.2026 Vertical.md & Laminam Sample Stickers-.md
+Maps to: CLIENT-MATERIALS.md requirements
+
+=== COMPANY PROFILE ===
+Company,ASTOH
+Founded,2015
+Base,Saudi Arabia (Riyadh, Jeddah, Dammam)
+Specialty,Premium surface fabrication (porcelain/quartz slabs)
+Brands,Laminam, Dekton
+Operations,Factories in Dammam and Jeddah
+Products,Kitchens, vanities, tables, doors
+Vision,Lead the region in high-end surface solutions
+Certifications,ISO 9001:2015, ISO 28000:2007
+
+=== KEY PROJECTS (from POs)===
+Project,Novotel Hotel
+Project Material,Quartz Silestone (vanities + fixed furniture)
+Project Thickness,12 mm
+Project Location,Madinah, Saudi Arabia
+Project Owner,OCC Weavers
+PO Date,08 August 2024
+PO Reference,OCC/C2204/P0/HK/0148
+
+Project,Roshn Garden Collection Villas
+Project Material,Dekton (grill countertop) + Quartz Silestone (vanity tops)
+Project Thickness,12 mm
+Project Location,Riyadh
+PO Date,January 18, 2024
+PO Reference,PO25-005
+
+Project,SEDRA 2 Offices Building
+Project Material,Quartz Silestone + Galvanized Steel L-Brackets
+Project Thickness,12 mm
+Project Location,Riyadh
+PO Date,February 29, 2024
+PO Reference,PO24-026
+
+Project,King Salman Park (KSP)
+Contractor,ASTOH Contracting Company
+Trade,Engineered & Corian and Quartz Stone
+Experience,11 Years in KSA
+ISO Certifications,9001, 14001, 45001
+
+=== LAMINAM PRODUCTS (from Sample Stickers)===
+Product Name,Finish,Thickness,Dimensions,Certifications,Country,Distributor
+DIAMOND CREAM,MATT,12 MM,1620×3240 MM,NSF (food safety),Italy,ASTOH INDUSTRY COMPANY
+PIETRA DI SAVOIA ANTRACITE,MATT,12 MM,1620×3240 MM,NSF (food safety),Italy,ASTOH INDUSTRY COMPANY
+PIETRA DI SAVOIA GRIGIA,MATT,12 MM,1620×3240 MM,NSF (food safety),Italy,ASTOH INDUSTRY COMPANY
+
+=== PRODUCT FEATURES (all Laminam products)===
+Feature,Value
+Hygienic Surface,Yes
+Easy Cleaning,Yes
+Stain-Resistant,Yes
+Heat-Resistant,Yes
+Scratch-Resistant,Yes
+Suitable for Food Contact,Yes
+Made in Italy,Yes
+
+=== APPLICATIONS REQUIREMENTS (from CLIENT-MATERIALS.md)===
+Application,Required Data,Status
+kitchen-worktops,Real descriptive copy (EN+AR),Pending
+kitchen-worktops,1-2 application photos,Pending
+kitchen-worktops,Product slugs (surfaces linked),Pending
+flooring,Real descriptive copy (EN+AR),Pending
+flooring,1-2 application photos,Pending
+flooring,Product slugs,Pending
+wall-cladding,Real descriptive copy (EN+AR),Pending
+wall-cladding,1-2 application photos,Pending
+wall-cladding,Product slugs,Pending
+exterior-facade-cladding,Real descriptive copy (EN+AR),Pending
+exterior-facade-cladding,1-2 application photos,Pending
+exterior-facade-cladding,Product slugs,Pending
+balcony-railing-covers,Real descriptive copy (EN+AR),Pending
+balcony-railing-covers,1-2 application photos,Pending
+balcony-railing-covers,Product slugs,Pending
+furnishing-elements,Real descriptive copy (EN+AR),Pending
+furnishing-elements,1-2 application photos,Pending
+furnishing-elements,Product slugs,Pending
+
+=== COLLECTIONS & EFFECTS REQUIREMENTS===
+Collection,Required Data,Status
+marmi,Real description copy (EN+AR),Pending
+marmi,Hero/lifestyle image,Pending
+neri,Real description copy (EN+AR),Pending
+neri,Hero/lifestyle image,Pending
+pietre,Real description copy (EN+AR),Pending
+pietre,Hero/lifestyle image,Pending
+calce,Real description copy (EN+AR),Pending
+calce,Hero/lifestyle image,Pending
+
+Effects (7),Real description copy (EN+AR),Pending
+Effects (7),Hero/lifestyle image,Pending
+Effects (7),Product slug list or removal,Pending
+Products (17),High-res surface photo (webp),17 placeholders exist
+Products (17),Technical spec data (thickness, dimensions, finishing),Pending
+
+=== PROJECTS DATA===
+Project,Category,Location,Image Needed
+Project 1,Residential,Location A,3:4 or 16:9
+Project 2,Hospitality,Location B,3:4 or 16:9
+Project 3,Commercial,Location C,3:4 or 16:9
+Project 4,Residential,Location D,3:4 or 16:9
+Project 5,Hospitality,Location E,3:4 or 16:9
+Project 6,Commercial,Location F,3:4 or 16:9
+
+=== NEWS CONTENT REQUIREMENTS===
+Article,Title (EN),Title (AR),Category,Date,Image (1:1),Status
+News 1,Coming soon placeholder,Coming soon placeholder,News,,Pending
+News 2,Coming soon placeholder,Coming soon placeholder,News,,Pending
+... (6 more articles)
+
+=== DOWNLOADS (PDFs)===
+Download,File Name,Status
+Technical Guide,Pending
+Installation Guide,Pending
+Care & Maintenance,Pending
+Fabrication Guide,Pending
+
+=== HOME HERO SLIDES===
+Slide#,Content,Aspect Ratio
+1,Kitchen worktop hero,16:9 desktop, 9:16 mobile crop ok
+2,Vanity / bathroom surface hero,16:9
+3,Big slab / large-format hero,16:9
+4,Showroom / factory lifestyle,16:9
+5 (optional),Seasonal/campaign visual,16:9
+
+=== BRAND VIDEO===
+Spec,Value
+Format,MP4 (H.264) preferred
+Aspect Ratio,Portrait 3:4 (e.g. 1080×1440) or square/vertical crop
+Length,10–30 seconds, seamless loop
+File Size,Under ~20 MB ideally
+Content Ideas,Slab close-ups, water/marble texture, production at factory, studio lifestyle

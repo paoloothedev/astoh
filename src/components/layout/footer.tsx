@@ -55,6 +55,9 @@ export async function Footer() {
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-muted-foreground">
               {t("tagline")}
             </p>
+            <p className="mt-3 max-w-xs text-xs leading-relaxed text-muted-foreground/80">
+              {t("laminam")}
+            </p>
             <div className="mt-7 flex items-center gap-3">
               {socials.map(({ href, label, Icon }) => (
                 <a

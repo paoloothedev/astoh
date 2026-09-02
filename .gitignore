@@ -43,3 +43,4 @@ next-env.d.ts
 # laminam reference archive (external drive artifacts)
 /en
 /standalone
+.gstack/

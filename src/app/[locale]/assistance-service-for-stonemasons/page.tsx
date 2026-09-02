@@ -35,7 +35,7 @@ export default async function ServicesStonemasonsPage({
         title={t("title")}
         intro={t("intro")}
         introAlign="left"
-        image="/images/home/countertop.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Servizi-trasformatori-2048x1152.jpg"
         imageAlt={t("title")}
         imageAspect="16-9"
         imageFull
@@ -45,14 +45,14 @@ export default async function ServicesStonemasonsPage({
         eyebrow={t("eyebrow")}
         title={t("title")}
         body={`${t("body1")}\n\n${t("body2")}`}
-        image="/images/home/vanities.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Servizi-trasformatori-2048x1152.jpg"
         alt={t("title")}
       />
       <EditorialSection
         eyebrow={t("eyebrow")}
         title={t("title")}
         body={`${t("body1")}\n\n${t("body2")}`}
-        image="/images/products/pietra-grey.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/08/PietraGrey-iNaturali-S-Natural-F1-Laminam.jpg"
         alt={t("title")}
       />
       <RecallSection

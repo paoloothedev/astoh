@@ -34,7 +34,7 @@ export default async function WorkWithUsPage({
     <>
       <Hero
         title={t("title")}
-        image="/images/about/why.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/People_2.jpg"
         imageAlt={t("title")}
         imagePriority
         heading={t("heroHeading")}
@@ -46,7 +46,7 @@ export default async function WorkWithUsPage({
         eyebrow={t("eyebrow")}
         title={t("title")}
         body={`${t("body1")}\n\n${t("body2")}`}
-        image="/images/about/vision.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Laminam_HQ-768x1024.jpg"
         alt={t("title")}
       />
 

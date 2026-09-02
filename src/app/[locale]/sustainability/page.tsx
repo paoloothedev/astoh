@@ -37,7 +37,7 @@ export default async function SustainabilityPage({
       <Hero
         title={t("title")}
         upper
-        image="/images/about/vision.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Sustainability.jpg"
         imageAlt={t("title")}
         imagePriority
         heading={t("heroHeading")}
@@ -49,12 +49,12 @@ export default async function SustainabilityPage({
         eyebrow={t("eyebrow")}
         title={t("title")}
         body={`${t("body1")}\n\n${t("body2")}`}
-        image="/images/about/focus.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Sustainability2-768x1024.jpg"
         alt={t("title")}
       />
 
       <ImageFull
-        image="/images/home/big-slabs.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Sustainability3-768x1024.jpg"
         alt={t("title")}
         aspect="aspect-[21/9]"
       />

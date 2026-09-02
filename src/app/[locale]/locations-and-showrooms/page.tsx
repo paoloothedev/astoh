@@ -34,7 +34,7 @@ export default async function LocationsPage({
     <>
       <Hero
         title={t("title")}
-        image="/images/home/big-slabs.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/pagina-sedi-showroom-1024x576.jpg"
         imageAlt={t("title")}
         imageAspect="16-9"
         imagePriority

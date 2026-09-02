@@ -20,6 +20,7 @@ export type FrameCard = {
   image: string;
   title: string;
   meta?: string;
+  href?: string;
 };
 
 export function FramesSection({
@@ -43,7 +44,7 @@ export function FramesSection({
 
   const goTo = (i: number) => {
     setActive(i);
-    swiperRef.current?.slideToLoop(i);
+    swiperRef.current?.slideTo(i);
   };
 
   return (
@@ -112,7 +113,6 @@ export function FramesSection({
             effect="coverflow"
             grabCursor
             centeredSlides
-            loop
             slidesPerView="auto"
             spaceBetween={24}
             coverflowEffect={{
@@ -139,7 +139,7 @@ export function FramesSection({
                 className="!w-[78%] sm:!w-[52%] lg:!w-[34%]"
               >
                 <Link
-                  href={`/products/${card.slug}`}
+                  href={card.href ?? `/products/${card.slug}`}
                   data-cursor="discover"
                   className="group block"
                 >
@@ -156,6 +156,11 @@ export function FramesSection({
                     <h5 className="l-display-4 font-heading font-medium text-primary">
                       {card.title}
                     </h5>
+                    {card.meta ? (
+                      <p className="l-label mt-2 text-muted-foreground">
+                        {card.meta}
+                      </p>
+                    ) : null}
                   </div>
                 </Link>
               </SwiperSlide>

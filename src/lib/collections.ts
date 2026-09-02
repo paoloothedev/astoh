@@ -13,7 +13,7 @@ export const collections: Collection[] = [
     slug: "marmi",
     nameKey: "marmi",
     descriptionKey: "marmi",
-    image: "/images/products/statuarietto.webp",
+    image: "https://www.laminam.com/wp-content/uploads/2023/08/Statuarietto-iNaturali-XL-Natural-F1Laminam.jpg",
     productSlugs: [
       "statuarietto",
       "altissimo",
@@ -27,14 +27,14 @@ export const collections: Collection[] = [
     slug: "neri",
     nameKey: "neri",
     descriptionKey: "neri",
-    image: "/images/products/noir-desir.webp",
+    image: "https://www.laminam.com/wp-content/uploads/2023/08/NoirDesir-iNaturali-S-Natural-F1-Laminam.jpg",
     productSlugs: ["noir-desir", "nero-greco", "sahara-noir", "nero-a-spacco"],
   },
   {
     slug: "pietre",
     nameKey: "pietre",
     descriptionKey: "pietre",
-    image: "/images/products/pietra-grey.webp",
+    image: "https://www.laminam.com/wp-content/uploads/2023/08/PietraGrey-iNaturali-S-Natural-F1-Laminam.jpg",
     productSlugs: [
       "pietra-di-savoia-grigia",
       "pietra-di-savoia-antracite",
@@ -46,7 +46,7 @@ export const collections: Collection[] = [
     slug: "calce",
     nameKey: "calce",
     descriptionKey: "calce",
-    image: "/images/products/diamind-cream.webp",
+    image: "https://www.laminam.com/wp-content/uploads/2023/08/DiamondCream-iNaturali-S-Natural-F1-Laminam-1.jpg",
     productSlugs: ["sabbia", "diamind-cream", "cristallo-gold"],
   },
 ];

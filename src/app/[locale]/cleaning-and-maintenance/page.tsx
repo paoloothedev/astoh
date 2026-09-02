@@ -35,7 +35,7 @@ export default async function CleaningPage({
     <>
       <Hero
         title={t("title")}
-        image="/images/home/countertop.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Restaurant-ShefTerrace-Ukraine12.jpg"
         imageAlt={t("title")}
         imageAspect="16-9"
         imagePriority
@@ -47,11 +47,11 @@ export default async function CleaningPage({
         eyebrow={t("eyebrow")}
         title={t("title")}
         body={`${t("body1")}\n\n${t("body2")}`}
-        image="/images/home/countertop.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Restaurant-ShefTerrace-Ukraine12.jpg"
         alt={t("title")}
       />
       <ImageFull
-        image="/images/home/vanities.webp"
+        image="https://www.laminam.com/wp-content/uploads/2023/09/Rivestimenti_pareti-1024x1321.jpg"
         alt={t("title")}
         aspect="aspect-[21/9]"
       />

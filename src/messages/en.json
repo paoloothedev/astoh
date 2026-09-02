@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "ASTOH | Premium Stone Manufacturer",
-    "description": "ASTOH is a leading stone manufacturer in Saudi Arabia, offering premium countertops, vanities and slabs of unmatched quality. Headquartered in Dammam since 2015.",
+    "title": "ASTOH | Laminam® Italian Large-Format Surfaces",
+    "description": "ASTOH is a leading stone manufacturer in Saudi Arabia and the exclusive distributor of Laminam® Italian porcelain slabs — premium countertops, vanities and large-format surfaces of unmatched quality. Headquartered in Dammam since 2015.",
     "countertops": "Countertops",
     "countertopsDescription": "Explore ASTOH's range of premium countertops featuring modern aesthetics and durable finishes.",
     "vanities": "Vanities",
@@ -108,6 +108,7 @@
     "crnLabel": "CRN: 2051055844",
     "rights": "All rights reserved.",
     "vanities": "Vanities",
+    "laminam": "Exclusively distributing Laminam® — Italy's leading large-format porcelain slabs.",
     "backToTop": "Back to top",
     "support": "Support",
     "collections": "Collections",
@@ -130,6 +131,20 @@
     "backHome": "Back to home",
     "cursorDiscover": "Discover",
     "cursorGallery": "Gallery"
+  },
+  "brand": {
+    "eyebrow": "Brands we distribute",
+    "title": "Distributing the world's leading surfaces",
+    "subtitle": "ASTOH is the exclusive Saudi distributor of Italian-engineered Laminam® surfaces — alongside the world's leading surface brands.",
+    "laminam": "Laminam®",
+    "laminamTag": "Italian brand · porcelain slabs",
+    "madeInItaly": "Made in Italy",
+    "distributedBy": "Exclusively distributed in Saudi Arabia by ASTOH",
+    "dekton": "Dekton®",
+    "dektonTag": "Ultra-compact · architectural",
+    "silestone": "Silestone®",
+    "silestoneTag": "Quartz · mineral surfaces",
+    "explore": "Explore Laminam surfaces"
   },
   "home": {
     "heroTitle": "Sculpted by nature, perfected by ASTOH",
@@ -207,7 +222,8 @@
     "focusDescription": "As industry experts, we expect a good year ahead. With a strong focus, all of us here are enthusiastic to provide you fulfilling products and services. Our aim is to redefine and shape spaces, so that they become an expression of our personality and give rise to places to live and work and feel at ease with ourselves and with others.",
     "title": "About us",
     "heroHeading": "Together, for well-being",
-    "heroBody": "We design premium quality natural surfaces to inspire architects, designers, and all those who wish to shape places where we can live well and feel confident. From kitchen worktops to furnishing elements, flooring and cladding, and also exterior façades: for us, every space tells a story."
+    "heroBody": "We design premium quality natural surfaces to inspire architects, designers, and all those who wish to shape places where we can live well and feel confident. From kitchen worktops to furnishing elements, flooring and cladding, and also exterior façades: for us, every space tells a story.",
+    "distributorLine": "ASTOH is the exclusive Saudi distributor of Laminam® — Italy's leading large-format porcelain slab brand."
   },
   "countertops": {
     "heroBadge": "Countertops",
@@ -226,7 +242,7 @@
     "phone": "Phone",
     "email": "E-mail",
     "location": "Location",
-    "headOffice": "Head Office",
+    "headOffice": "Main Office",
     "office": "Zou Alnoren Building (1), Office 301 — Jeddah, Al-Ashrafia",
     "branches": "Other Branches",
     "dammam": "Dammam: Al-Awjam Industrial Area, Qatif",
@@ -259,10 +275,14 @@
     "madeIn": "Made in",
     "madeInValue": "Italy",
     "dimensions": "Dimensions",
-    "dimensionsValue": "162 × 324 cm",
+    "dimensionsValue": "1620 × 3240 mm",
     "finished": "Finished",
     "mitredEdge": "Mitred Edge",
     "mitredEdgeValue": "4 cm",
+    "certifications": "Certifications",
+    "brandLabel": "Laminam® · Italian brand",
+    "materialsTitle": "Material",
+    "materialValue": "Italian porcelain slab — made in Italy",
     "advantages": "Advantages",
     "heatResistant": "Heat resistant",
     "scratchResistant": "Scratch resistant",
@@ -576,7 +596,7 @@
     "branch": "Branch",
     "hours": "Sun – Thu · 8am – 5pm",
     "jeddah": "Jeddah",
-    "jeddahRole": "Head Office & Showroom",
+    "jeddahRole": "Office & Showroom",
     "jeddahAddress": "Zou Alnoren Building (1), Office 301 — Jeddah, Al-Ashrafia",
     "dammam": "Dammam",
     "dammamRole": "Production & Fabrication",
@@ -589,7 +609,7 @@
   "downloads": {
     "eyebrow": "Downloads",
     "title": "Technical documentation",
-    "subtitle": "All our technical guides can be viewed and downloaded in PDF format.",
+    "subtitle": "All our technical guides, the company profile and our certificates can be viewed and downloaded in PDF format.",
     "d1Title": "Technical guide",
     "d1File": "ASTOH Technical Guide",
     "d2Title": "Installation guide",
@@ -597,7 +617,11 @@
     "d3Title": "Care and maintenance",
     "d3File": "ASTOH Care and Maintenance Guide",
     "d4Title": "Fabrication guide",
-    "d4File": "ASTOH Fabrication Guide"
+    "d4File": "ASTOH Fabrication Guide",
+    "d5Title": "Company Profile",
+    "d5File": "ASTOH Company Profile",
+    "d6Title": "Certificates",
+    "d6File": "ASTOH Certificates"
   },
   "sizes": {
     "eyebrow": "Sizes and Thickness",
@@ -624,7 +648,25 @@
     "subtitle": "Quality, safety and sustainability — verified by independent standards.",
     "body1": "ASTOH operates to the highest international standards of quality, safety and environmental responsibility, across every step of our process.",
     "body2": "Our surfaces and fabrication methods are compliant with rigorous industry certifications, giving architects and homeowners complete confidence.",
-    "heroHeading": "A measurable quality"
+    "heroHeading": "A measurable quality",
+    "profileTitle": "Company Profile",
+    "profileDesc": "Download the ASTOH company profile — brands, operations, certifications and key projects.",
+    "profileFile": "ASTOH Company Profile",
+    "c1Code": "ISO 9001:2015",
+    "c1Title": "Quality Management",
+    "c1Desc": "Certified quality-management system for premium surface fabrication and distribution.",
+    "c2Code": "ISO 14001",
+    "c2Title": "Environmental Management",
+    "c2Desc": "Environmental responsibility embedded across our operations.",
+    "c3Code": "ISO 45001",
+    "c3Title": "Occupational Health & Safety",
+    "c3Desc": "A safe, compliant workplace certified to international standards.",
+    "c4Code": "ISO 28000:2007",
+    "c4Title": "Supply Chain Security",
+    "c4Desc": "Secure, reliable supply-chain management for every delivery.",
+    "c5Code": "NSF",
+    "c5Title": "Food Safety",
+    "c5Desc": "Laminam® surfaces — certified by the National Sanitation Foundation (NSF) for food contact."
   },
   "sustainability": {
     "eyebrow": "Sustainability",

@@ -66,7 +66,7 @@ function buildNav(
           id: "products-media",
           label: t("products"),
           image: {
-            src: "/images/home/big-slabs.webp",
+            src: "https://www.laminam.com/wp-content/uploads/2023/10/Flooring_Laminam.jpg",
             alt: t("bigSlabs"),
             eyelet: t("productCta"),
           },
@@ -194,6 +194,9 @@ export function Navbar() {
   }
 
   const activeNode = openMenu ? findNode(openMenu) : undefined;
+  const activeNodeIsFlat = Boolean(
+    activeNode?.children?.every((c) => !c.image && !c.children),
+  );
 
   function hasSubnav(node?: MenuNode): node is MenuNode & { children: MenuNode[] } {
     return Boolean(node?.children && node.children.length > 0);
@@ -252,34 +255,35 @@ export function Navbar() {
             ? "bg-gradient-to-b from-black/25 to-transparent"
             : "border-b border-border/60 bg-background/90 backdrop-blur-xl",
         )}
+        onMouseLeave={closeMenu}
       >
         <nav
           className={cn(
             "mx-auto flex max-w-[1400px] items-center justify-between gap-6 px-4 transition-[height] duration-500 ease-out sm:px-6 lg:px-8",
             headerH,
           )}
-          onMouseLeave={closeMenu}
         >
           {/* Logo */}
           <Link
             href="/"
             aria-label="ASTOH"
-            className="flex shrink-0 items-center gap-2.5"
+            className="group flex shrink-0 items-center gap-2.5"
             onClick={() => setMobileOpen(false)}
           >
             <span
               className={cn(
-                "flex size-8 items-center justify-center rounded-full font-heading text-lg font-semibold",
+                "flex size-8 items-center justify-center rounded-full font-heading text-lg font-semibold transition-all duration-300",
                 overHero
-                  ? "border border-white/40 bg-white/10 text-white"
-                  : "border border-foreground/40 bg-primary/10 text-primary",
+                  ? "border border-white/40 bg-white/10 text-white group-hover:border-white group-hover:bg-white group-hover:text-primary"
+                  : "border border-foreground/40 bg-primary/10 text-primary group-hover:border-primary group-hover:bg-primary group-hover:text-white",
               )}
             >
               A
             </span>
             <span
               className={cn(
-                "font-heading text-lg font-semibold tracking-[0.22em] uppercase",
+                "relative font-heading text-lg font-semibold tracking-[0.22em] uppercase transition-colors duration-300",
+                "after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-300 group-hover:after:scale-x-100 rtl:after:origin-right",
                 overHero ? "text-white" : "text-foreground",
               )}
             >
@@ -361,78 +365,107 @@ export function Navbar() {
               className="absolute inset-x-0 top-full hidden border-b border-border/60 bg-background/95 backdrop-blur-xl xl:block"
             >
               <div className="mx-auto max-w-[1400px] px-4 py-12 sm:px-6 lg:px-8">
-                <div
-                  className={cn(
-                    "grid gap-10",
-                    activeNode.children.some((c) => c.image)
-                      ? "grid-cols-[1.2fr_1.2fr_1.2fr_1.4fr]"
-                      : activeNode.children.length > 1
-                        ? "grid-cols-[repeat(auto-fit,minmax(180px,1fr))]"
-                        : "grid-cols-1",
-                  )}
-                >
-                  {activeNode.children.map((child) => {
-                    if (child.image) {
-                      return (
-                        <div key={child.id} className="flex flex-col justify-center">
-                          <p className="l-label mb-4 text-muted-foreground">
-                            {child.image.eyelet}
-                          </p>
-                          <Link
-                            href="/products"
-                            onClick={closeMenu}
-                            className="group relative block aspect-[16/9] overflow-hidden border border-border/60"
-                          >
-                            <Image
-                              src={child.image.src}
-                              alt={child.image.alt}
-                              fill
-                              sizes="320px"
-                              className="object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-105"
-                            />
-                            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent" />
-                            <div className="absolute inset-x-0 bottom-0 p-5">
-                              <h4 className="font-heading text-lg font-medium text-white">
-                                {child.image.alt}
-                              </h4>
-                            </div>
-                          </Link>
-                        </div>
-                      );
-                    }
+                {activeNodeIsFlat ? (
+                  <div className="grid grid-cols-1">
+                    <div>
+                      <p className="l-label mb-5 text-muted-foreground">
+                        {activeNode.label}
+                      </p>
+                      <ul className="space-y-3">
+                        {activeNode.children.map((leaf) => (
+                          <li key={leaf.id}>
+                            <Link
+                              href={leaf.href!}
+                              onClick={closeMenu}
+                              className="group inline-flex items-center gap-3"
+                            >
+                              <span className="l-label text-foreground transition-colors group-hover:text-primary">
+                                {leaf.label}
+                              </span>
+                              <ChevronRight
+                                className="size-3.5 text-primary opacity-0 transition-opacity duration-300 group-hover:opacity-100 rtl:-scale-x-100"
+                                aria-hidden
+                              />
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+                ) : (
+                  <div
+                    className={cn(
+                      "grid gap-10",
+                      activeNode.children.some((c) => c.image)
+                        ? "grid-cols-[1.2fr_1.2fr_1.2fr_1.4fr]"
+                        : activeNode.children.length > 1
+                          ? "grid-cols-[repeat(auto-fit,minmax(180px,1fr))]"
+                          : "grid-cols-1",
+                    )}
+                  >
+                    {activeNode.children.map((child) => {
+                      if (child.image) {
+                        return (
+                          <div key={child.id} className="flex flex-col justify-center">
+                            <p className="l-label mb-4 text-muted-foreground">
+                              {child.image.eyelet}
+                            </p>
+                            <Link
+                              href="/products"
+                              onClick={closeMenu}
+                              className="group relative block aspect-[16/9] overflow-hidden border border-border/60"
+                            >
+                              <Image
+                                src={child.image.src}
+                                alt={child.image.alt}
+                                fill
+                                sizes="320px"
+                                className="object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-105"
+                              />
+                              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent" />
+                              <div className="absolute inset-x-0 bottom-0 p-5">
+                                <h4 className="font-heading text-lg font-medium text-white">
+                                  {child.image.alt}
+                                </h4>
+                              </div>
+                            </Link>
+                          </div>
+                        );
+                      }
 
-                    if (child.children) {
-                      return (
-                        <div key={child.id}>
-                          <p className="l-label mb-5 text-muted-foreground">
-                            {child.label}
-                          </p>
-                          <ul className="space-y-3">
-                            {child.children.map((leaf) => (
-                              <li key={leaf.id}>
-                                <Link
-                                  href={leaf.href!}
-                                  onClick={closeMenu}
-                                  className="group inline-flex items-center gap-3"
-                                >
-                                  <span className="l-label text-foreground transition-colors group-hover:text-primary">
-                                    {leaf.label}
-                                  </span>
-                                  <ChevronRight
-                                    className="size-3.5 text-primary opacity-0 transition-opacity duration-300 group-hover:opacity-100 rtl:-scale-x-100"
-                                    aria-hidden
-                                  />
-                                </Link>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      );
-                    }
+                      if (child.children) {
+                        return (
+                          <div key={child.id}>
+                            <p className="l-label mb-5 text-muted-foreground">
+                              {child.label}
+                            </p>
+                            <ul className="space-y-3">
+                              {child.children.map((leaf) => (
+                                <li key={leaf.id}>
+                                  <Link
+                                    href={leaf.href!}
+                                    onClick={closeMenu}
+                                    className="group inline-flex items-center gap-3"
+                                  >
+                                    <span className="l-label text-foreground transition-colors group-hover:text-primary">
+                                      {leaf.label}
+                                    </span>
+                                    <ChevronRight
+                                      className="size-3.5 text-primary opacity-0 transition-opacity duration-300 group-hover:opacity-100 rtl:-scale-x-100"
+                                      aria-hidden
+                                    />
+                                  </Link>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        );
+                      }
 
-                    return null;
-                  })}
-                </div>
+                      return null;
+                    })}
+                  </div>
+                )}
               </div>
             </motion.div>
           ) : null}

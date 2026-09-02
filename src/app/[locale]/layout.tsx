@@ -44,9 +44,12 @@ export const metadata: Metadata = {
     template: "%s | ASTOH",
   },
   description:
-    "ASTOH is a leading stone manufacturer in Saudi Arabia, offering premium countertops, vanities and slabs of unmatched quality.",
+    "ASTOH is a leading stone manufacturer in Saudi Arabia and the exclusive distributor of Laminam® Italian large-format porcelain slabs, offering premium countertops, vanities and surfaces of unmatched quality.",
   keywords: [
     "ASTOH",
+    "Laminam",
+    "Laminam Saudi Arabia",
+    "Italian porcelain slabs",
     "Countertops",
     "Stone Manufacturer",
     "Saudi Arabia",
