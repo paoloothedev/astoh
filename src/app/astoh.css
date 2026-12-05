@@ -204,9 +204,9 @@ body{margin:0}
 
 /* whatsapp */
 .wa-w{position:fixed;bottom:28px;inset-inline-end:28px;z-index:40;width:58px;height:58px}
-.wa-ring{position:absolute;inset:0;border:2px solid #B29A82;animation:ring 2.4s ease-out infinite;pointer-events:none}
-.wa{position:relative;display:flex;align-items:center;justify-content:center;width:58px;height:58px;background:var(--tx);color:var(--bg);transition:transform .3s ease,background-color .3s ease,color .3s ease !important}
-.wa:hover{background:#B29A82;color:#090A0A;transform:translateY(-4px)}
+.wa-ring{position:absolute;inset:0;border:2px solid #25D366;animation:ring 2.4s ease-out infinite;pointer-events:none}
+.wa{position:relative;display:flex;align-items:center;justify-content:center;width:58px;height:58px;background:#25D366;color:#fff;transition:transform .3s ease,background-color .3s ease,color .3s ease !important}
+.wa:hover{background:#1ebe5a;color:#fff;transform:translateY(-4px)}
 
 /* keyframes */
 @keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
