@@ -38,7 +38,8 @@ export const emptyContent = (): Content => ({
 });
 
 /** rows from content_docs -> Content */
-export function buildContent(rows: { collection: string; id: string; data: Record<string, unknown> }[]): Content {
+/** hideDemo: per collection, drop items flagged _demo once any real (unflagged) item exists. */
+export function buildContent(rows: { collection: string; id: string; data: Record<string, unknown> }[], hideDemo = false): Content {
   const c = emptyContent();
   for (const r of rows) {
     if (r.collection === "cfg") {
@@ -48,6 +49,7 @@ export function buildContent(rows: { collection: string; id: string; data: Recor
       (c[r.collection as CollName] as Doc[]).push({ id: r.id, ...r.data } as Doc);
     }
   }
+  if (hideDemo) for (const k of COLLS) { const l = c[k] as Doc[]; if (l.some((d) => !d._demo)) (c[k] as Doc[]) = l.filter((d) => !d._demo); }
   for (const k of COLLS) (c[k] as Doc[]).sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   return c;
 }

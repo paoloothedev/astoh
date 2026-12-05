@@ -6,7 +6,7 @@ export async function getContent(): Promise<Content> {
   try {
     const { data, error } = await supabaseServer().from("content_docs").select("collection,id,data");
     if (error || !data) return emptyContent();
-    return buildContent(data);
+    return buildContent(data, true);
   } catch {
     return emptyContent();
   }

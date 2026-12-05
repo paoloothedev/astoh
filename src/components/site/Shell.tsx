@@ -85,7 +85,7 @@ export default function Shell({ lang, site, texts, children }: { lang: Lang; sit
         </div>
       </header>
 
-      {children}
+      <main id="main">{children}</main>
 
       <footer id="footer" className="ftr">
         <div className="field" aria-hidden="true"></div>

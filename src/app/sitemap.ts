@@ -1,13 +1,16 @@
 import type { MetadataRoute } from "next";
+import { getContent } from "@/lib/content";
+import { BASE } from "@/lib/site";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const base = process.env.NEXT_PUBLIC_SITE_URL || "https://astoh.sa";
-  const pages = ["", "/products", "/projects", "/about", "/contact", "/news"];
-  return pages.flatMap((p) =>
+export const revalidate = 3600;
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const c = await getContent();
+  const paths = ["", "/products", "/projects", "/about", "/contact", "/news", ...c.news.map((n) => `/news/${n.id}`), ...c.pages.map((p) => `/info/${p.id}`)];
+  const now = new Date();
+  return paths.flatMap((p) =>
     ["en", "ar"].map((l) => ({
-      url: `${base}/${l}${p}`,
-      changeFrequency: "weekly" as const,
-      alternates: { languages: { en: `${base}/en${p}`, ar: `${base}/ar${p}` } },
+      url: `${BASE}/${l}${p}`, lastModified: now, changeFrequency: "weekly" as const, priority: p === "" ? 1 : 0.7,
+      alternates: { languages: { en: `${BASE}/en${p}`, ar: `${BASE}/ar${p}` } },
     })),
   );
 }

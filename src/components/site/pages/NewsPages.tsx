@@ -38,7 +38,7 @@ export function NewsDetailPage({ lang, c, id }: { lang: Lang; c: Content; id: st
       <PageHero lang={lang} tx={tx} crumb={tx("newsTag")} title={loc(lang, n, "title")} sub={loc(lang, n, "date")} />
       <section className="sec">
         <div className="wrap">
-          {n.img && <div className="im chm rv-p" style={{ height: 460, marginBottom: 48 }}>{/* eslint-disable-next-line @next/next/no-img-element */}<img src={B(n.img)} alt="" /></div>}
+          {n.img && <div className="im chm rv-p" style={{ height: 460, marginBottom: 48 }}>{/* eslint-disable-next-line @next/next/no-img-element */}<img src={B(n.img)} alt={loc(lang, n, "title")} /></div>}
           <div style={{ maxWidth: 760 }}>
             {paras.map((p, i) => <p className="lead rv" style={{ marginBottom: 24, ...v("i", Math.min(i, 3)) }} key={i}>{p}</p>)}
             <div className="row" style={{ marginTop: 40 }}>

@@ -12,12 +12,18 @@ type Props = { lang: Lang; slides: Slide[]; kicker: string; sub: string; cta: st
 export default function Cover({ lang, slides, kicker, sub, cta, spec, emptyMsg }: Props) {
   const [i, setI] = useState(0);
   const [tick, setTick] = useState(0);
+  const [more, setMore] = useState(false); // load the other slides only after the first paint
   const n = slides.length;
 
   const go = (k: number) => {
     setI(((k % n) + n) % n);
     setTick((t) => t + 1);
   };
+
+  useEffect(() => {
+    const id = setTimeout(() => setMore(true), 1200);
+    return () => clearTimeout(id);
+  }, []);
 
   useEffect(() => {
     if (n < 2) return;
@@ -41,12 +47,12 @@ export default function Cover({ lang, slides, kicker, sub, cta, spec, emptyMsg }
 
   return (
     <section id="top" className="cover">
-      {slides.map((s, k) => (
+      {slides.map((s, k) => (k > 0 && !more ? null : (
         <div className={"cv-bg" + (k === cur ? " on" : "")} key={s.id}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={B(s.bd)} alt="" fetchPriority={k === 0 ? "high" : "auto"} />
+          <img src={B(s.bd)} alt="" fetchPriority={k === 0 ? "high" : "auto"} decoding="async" />
         </div>
-      ))}
+      )))}
       <div className="cv-shade" aria-hidden="true"></div>
       <div className="cv-sw" aria-hidden="true">
         <div className="cv-sw-c chm">

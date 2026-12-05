@@ -267,6 +267,7 @@ export function ViewSettings({ ctx }: { ctx: Ctx }) {
         <div className="row">
           <button className="btn btn-g" onClick={dl}><span>{ar ? "تصدير البيانات" : "Export data"}</span></button>
           <label className="btn btn-g" style={{ cursor: "pointer" }}><span>{ar ? "استيراد بيانات" : "Import data"}</span><input ref={fileRef} type="file" accept="application/json" style={{ display: "none" }} onChange={imp} /></label>
+          <button className="btn btn-g" onClick={() => op(() => data.deleteDemo(), t.saved)}><span>{ar ? "حذف كل البيانات التجريبية" : "Delete all demo data"}</span></button>
           <button className="btn btn-g" onClick={() => { if (arm) { setArm(false); op(() => data.resetToSeed(), t.saved); } else setArm(true); }}><span>{arm ? t.confirm : ar ? "العودة للبيانات الأصلية" : "Reset to original content"}</span></button>
         </div>
       </div>

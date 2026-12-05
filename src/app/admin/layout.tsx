@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Alexandria } from "next/font/google";
 import "../astoh.css";
 
-const alexandria = Alexandria({ subsets: ["arabic", "latin"], variable: "--f-ar", display: "swap" });
+const alexandria = Alexandria({ subsets: ["arabic", "latin"], variable: "--f-ar", display: "swap", preload: false });
 
 export const metadata: Metadata = {
   title: "ASTOH Dashboard",

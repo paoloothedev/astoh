@@ -44,11 +44,13 @@ export function useAdminData(enabled: boolean) {
   const write = useCallback(async (collection: string, id: string, data: Record<string, unknown>) => {
     const clean = JSON.parse(JSON.stringify(data));
     delete clean.id;
+    const prev = rows.find((x) => x.collection === collection && x.id === id);
+    if (prev?.data?._demo && clean._demo === undefined) clean._demo = true; // editing a demo item keeps it demo
     const { error } = await sb.from("content_docs").upsert({ collection, id, data: clean }, { onConflict: "collection,id" });
     if (error) throw error;
     upsertLocal({ collection, id, data: clean });
     revalidate();
-  }, [sb, revalidate]);
+  }, [sb, revalidate, rows]);
 
   const remove = useCallback(async (collection: string, id: string) => {
     const { error } = await sb.from("content_docs").delete().eq("collection", collection).eq("id", id);
@@ -76,7 +78,13 @@ export function useAdminData(enabled: boolean) {
   };
   const resetToSeed = async () => {
     const n = seed as unknown as Record<string, Record<string, Record<string, unknown>>>;
-    await upsertMany(Object.entries(n).flatMap(([collection, docs]) => Object.entries(docs).map(([id, data]) => ({ collection, id, data }))));
+    await upsertMany(Object.entries(n).flatMap(([collection, docs]) => Object.entries(docs).map(([id, data]) => ({ collection, id, data: collection === "cfg" ? data : { ...data, _demo: true } }))));
+  };
+  const deleteDemo = async () => {
+    const { error } = await sb.from("content_docs").delete().neq("collection", "cfg").filter("data->>_demo", "eq", "true");
+    if (error) throw error;
+    await load();
+    revalidate();
   };
 
   const upload = useCallback(async (file: File): Promise<string> => {
@@ -87,6 +95,6 @@ export function useAdminData(enabled: boolean) {
     return sb.storage.from("media").getPublicUrl(path).data.publicUrl;
   }, [sb]);
 
-  return { content, ready, write, remove, exportJson, importJson, resetToSeed, upload };
+  return { content, ready, write, remove, exportJson, importJson, resetToSeed, deleteDemo, upload };
 }
 export type AdminData = ReturnType<typeof useAdminData>;

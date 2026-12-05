@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { supabaseBrowser } from "@/lib/supabase";
 import { Arrow } from "../ui";
 
 type Labels = { name: string; phone: string; mail: string; type: string; msg: string; wa: string; ml: string };
@@ -10,8 +9,9 @@ export default function ContactForm({ labels, types, whatsapp, email }: { labels
   const [f, setF] = useState({ name: "", phone: "", mail: "", type: types[0] ?? "", msg: "" });
   const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => setF((p) => ({ ...p, [k]: e.target.value }));
 
-  const save = () => {
+  const save = async () => {
     if (!f.msg.trim()) return;
+    const { supabaseBrowser } = await import("@/lib/supabase");
     supabaseBrowser()
       .from("leads")
       .insert({ name: f.name.trim() || "-", email: f.mail.trim() || null, phone: f.phone.trim() || null, message: `${f.type}: ${f.msg}`.trim().slice(0, 4000) })
