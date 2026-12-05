@@ -175,15 +175,15 @@ export default function HomePage({ lang, c }: { lang: Lang; c: Content }) {
           <SectionHead n="07" label={tx("newsTag")} />
           <div className="news-head">
             <h2 className="h2 rv">{tx("newsTitle")}</h2>
-            <a className="link rv" href="#news"><span>{tx("newsAll")}</span><Arrow /></a>
+            <Link className="link rv" href={`/${lang}/news`}><span>{tx("newsAll")}</span><Arrow /></Link>
           </div>
           <div className="news">
             {c.news.map((n, i) => (
-              <a className="news-i rv" href="#news" style={v("i", i)} key={n.id}>
+              <Link className="news-i rv" href={`/${lang}/news/${n.id}`} style={v("i", i)} key={n.id}>
                 <div className="news-m"><span>{tx("newsTag")}</span><span>{loc(lang, n, "date")}</span></div>
                 <h3 className="news-t">{loc(lang, n, "title")}</h3>
                 <Arrow />
-              </a>
+              </Link>
             ))}
           </div>
         </div>

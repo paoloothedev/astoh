@@ -37,5 +37,12 @@ export const FOOT = {
   ar: [["المنتجات", "المجموعات", "التأثيرات", "التطبيقات", "المقاسات والسماكات", "التنظيف والصيانة"], ["من نحن", "المواقع", "الشهادات", "الاستدامة", "انضم إلينا"], ["الأخبار", "الأسئلة الشائعة", "تواصل معنا", "الوثائق الفنية"]],
 } as const;
 
+// Menu/footer link targets (path after /<lang>), same order as FOOT. Info pages are editable from the dashboard.
+export const FOOT_LINKS: string[][] = [
+  ["/products", "/info/collections", "/info/effects", "/info/applications", "/info/sizes-and-thickness", "/info/cleaning-and-maintenance"],
+  ["/about", "/info/locations", "/info/certifications", "/info/sustainability", "/info/work-with-us"],
+  ["/news", "/info/faq", "/contact", "/info/technical-documentation"],
+];
+
 export type Route = "home" | "products" | "projects" | "about" | "contact";
 export const hrefOf = (lang: Lang, r: Route) => (r === "home" ? `/${lang}` : `/${lang}/${r}`);

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { B, IMG } from "@/lib/assets";
-import { FOOT, hrefOf, makeTx, rootStyle, type Route, type Theme } from "@/lib/i18n";
+import { FOOT, FOOT_LINKS, hrefOf, makeTx, rootStyle, type Route, type Theme } from "@/lib/i18n";
 import { T, type Lang } from "@/lib/texts";
 import type { SiteCfg, TextOverrides } from "@/lib/types";
 
@@ -40,12 +40,10 @@ export default function Shell({ lang, site, texts, children }: { lang: Lang; sit
 
   const lbl = ar ? ["المنتجات", "لماذا أسطح", "المشاريع", "أين تجدنا", "الشركة", "الاستدامة"] : ["Products", "Why ASTOH", "Projects", "Where to buy", "Company", "Sustainability"];
   const subP = FOOT[lang][0], subC = FOOT[lang][1];
-  const subCMap: Route[] = ["about", "contact", "about", "about", "contact"];
   const h = (r: Route) => hrefOf(lang, r);
 
   const cols = FOOT[lang];
   const titles = ar ? ["المنتجات", "الشركة", "الدعم"] : ["Products", "Company", "Support"];
-  const footMap: Route[][] = [["products", "products", "products", "products", "products", "products"], ["about", "contact", "about", "about", "contact"], ["home", "contact", "contact", "products"]];
   const hours = ar ? [site.hoursAr, site.hours2Ar] : [site.hoursEn, site.hours2En];
   const wa = site.whatsapp || "";
 
@@ -62,14 +60,14 @@ export default function Shell({ lang, site, texts, children }: { lang: Lang; sit
           <nav className="nav-links" aria-label="Primary">
             <div className="nl-w">
               <Link className="nl" href={h("products")}><span>{lbl[0]}</span>{CARET}</Link>
-              <div className="sub">{subP.map((l) => <Link key={l} href={h("products")}>{l}</Link>)}</div>
+              <div className="sub">{subP.map((l, i) => <Link key={l} href={`/${lang}${FOOT_LINKS[0][i]}`}>{l}</Link>)}</div>
             </div>
             <div className="nl-w"><Link className="nl" href={h("about")}><span>{lbl[1]}</span></Link></div>
             <div className="nl-w"><Link className="nl" href={h("projects")}><span>{lbl[2]}</span></Link></div>
             <div className="nl-w"><Link className="nl" href={h("contact")}><span>{lbl[3]}</span></Link></div>
             <div className="nl-w">
               <Link className="nl" href={h("about")}><span>{lbl[4]}</span>{CARET}</Link>
-              <div className="sub">{subC.map((l, i) => <Link key={l} href={h(subCMap[i])}>{l}</Link>)}</div>
+              <div className="sub">{subC.map((l, i) => <Link key={l} href={`/${lang}${FOOT_LINKS[1][i]}`}>{l}</Link>)}</div>
             </div>
           </nav>
           <div className="hdr-act">
@@ -107,7 +105,7 @@ export default function Shell({ lang, site, texts, children }: { lang: Lang; sit
             {cols.map((c, i) => (
               <div className="rv" style={{ ["--i" as string]: i + 1 }} key={i}>
                 <h4 className="ftr-h">{titles[i]}</h4>
-                <ul className="ftr-l">{c.map((l, j) => <li key={l}><Link href={h(footMap[i][j])}>{l}</Link></li>)}</ul>
+                <ul className="ftr-l">{c.map((l, j) => <li key={l}><Link href={`/${lang}${FOOT_LINKS[i][j]}`}>{l}</Link></li>)}</ul>
               </div>
             ))}
             <div className="rv" style={{ ["--i" as string]: 4 }}>
