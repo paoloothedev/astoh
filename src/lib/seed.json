@@ -1,0 +1,526 @@
+{
+ "brands": {
+  "b01": {
+   "name": "Laminam®",
+   "tag": "Italian brand · porcelain slabs",
+   "tagAr": "علامة إيطالية · ألواح بورسلين",
+   "desc": "Made in Italy · Exclusively distributed in Saudi Arabia by ASTOH",
+   "descAr": "صُنع في إيطاليا · موزّع حصري في المملكة عبر أسطح",
+   "featured": true,
+   "order": 1
+  },
+  "b02": {
+   "name": "Dekton®",
+   "tag": "Ultra-compact · architectural",
+   "tagAr": "فائق الكثافة · معماري",
+   "desc": "Ultra-compact · architectural",
+   "descAr": "فائق الكثافة · معماري",
+   "featured": false,
+   "order": 2
+  },
+  "b03": {
+   "name": "Silestone®",
+   "tag": "Quartz · mineral surfaces",
+   "tagAr": "كوارتز · أسطح معدنية",
+   "desc": "Quartz · mineral surfaces",
+   "descAr": "كوارتز · أسطح معدنية",
+   "featured": false,
+   "order": 3
+  }
+ },
+ "cfg": {
+  "site": {
+   "whatsapp": "966537555694",
+   "phone": "00966 53 755 5694",
+   "emailSales": "Sales@gpmstone.com",
+   "emailGeneral": "Contact@gpmstone.com",
+   "web": "www.astoh.sa",
+   "crn": "2051055844",
+   "hoursEn": "Sunday – Thursday, 8:00 am – 5:00 pm",
+   "hoursAr": "الأحد – الخميس، 8:00 ص – 5:00 م",
+   "hours2En": "Closed Friday & Saturday",
+   "hours2Ar": "الجمعة والسبت: إجازة",
+   "headEn": "King Khalid Rd, P.O Box 3892, Khobar 31952, Saudi Arabia",
+   "headAr": "طريق الملك خالد، ص.ب 3892، الخبر 31952، المملكة العربية السعودية",
+   "factoriesEn": "Eastern Region (Al Qatif) · Jeddah",
+   "factoriesAr": "المنطقة الشرقية (القطيف) · جدة",
+   "showroomsEn": "Jeddah · Dammam · Riyadh",
+   "showroomsAr": "جدة · الدمام · الرياض",
+   "facebook": "https://www.facebook.com/share/auKdJL8FWEnyEuLf/",
+   "instagram": "https://www.instagram.com/_u/astoh_/",
+   "tiktok": "https://www.tiktok.com/@astoh_",
+   "showPrices": true,
+   "priceUnit": "m2",
+   "currency": "SAR",
+   "img": {}
+  },
+  "texts": {
+   "en": {},
+   "ar": {}
+  }
+ },
+ "collections": {
+  "c01": {
+   "name": "Marmi",
+   "nameAr": "مارمي",
+   "count": "6 Surfaces",
+   "countAr": "6 أسطح",
+   "order": 1
+  },
+  "c02": {
+   "name": "Neri",
+   "nameAr": "نيري",
+   "count": "4 Surfaces",
+   "countAr": "4 أسطح",
+   "order": 2
+  },
+  "c03": {
+   "name": "Pietre",
+   "nameAr": "بيترا",
+   "count": "4 Surfaces",
+   "countAr": "4 أسطح",
+   "order": 3
+  },
+  "c04": {
+   "name": "Calce",
+   "nameAr": "كالتشي",
+   "count": "3 Surfaces",
+   "countAr": "3 أسطح",
+   "order": 4
+  }
+ },
+ "news": {
+  "n01": {
+   "title": "ASTOH at the Salone del Mobile",
+   "titleAr": "أسطح في معرض ساليني دل موبيلي",
+   "date": "March 2026",
+   "dateAr": "مارس 2026",
+   "order": 1
+  },
+  "n02": {
+   "title": "New arrivals: the big slab collection",
+   "titleAr": "وصل حديثًا: مجموعة الألواح الكبيرة",
+   "date": "February 2026",
+   "dateAr": "فبراير 2026",
+   "order": 2
+  },
+  "n03": {
+   "title": "ASTOH named among the best stone manufacturers",
+   "titleAr": "أسطح ضمن أفضل مصنّعي الحجر",
+   "date": "January 2026",
+   "dateAr": "يناير 2026",
+   "order": 3
+  },
+  "n04": {
+   "title": "Behind the surface: our production process",
+   "titleAr": "ما وراء السطح: رحلة التصنيع لدينا",
+   "date": "December 2025",
+   "dateAr": "ديسمبر 2025",
+   "order": 4
+  }
+ },
+ "products": {
+  "p01": {
+   "name": "Bianco Statuario Venato",
+   "finish": "Polished",
+   "tone": "light",
+   "atlas": 0,
+   "status": "published",
+   "order": 1
+  },
+  "p02": {
+   "name": "Bianco Statuario Venato",
+   "finish": "Soft",
+   "tone": "light",
+   "atlas": 1,
+   "status": "published",
+   "order": 2
+  },
+  "p03": {
+   "name": "Diamond Cream",
+   "finish": "Matt",
+   "tone": "warm",
+   "atlas": 2,
+   "status": "published",
+   "order": 3
+  },
+  "p04": {
+   "name": "Cristallo Gold",
+   "finish": "Matt",
+   "tone": "warm",
+   "atlas": 3,
+   "status": "published",
+   "order": 4
+  },
+  "p05": {
+   "name": "Noir Desir",
+   "finish": "Polished",
+   "tone": "dark",
+   "atlas": 4,
+   "status": "published",
+   "order": 5
+  },
+  "p06": {
+   "name": "Noir Desir",
+   "finish": "Matt",
+   "tone": "dark",
+   "atlas": 5,
+   "status": "published",
+   "order": 6
+  },
+  "p07": {
+   "name": "Taj Mahal",
+   "finish": "Polished",
+   "tone": "warm",
+   "atlas": 6,
+   "status": "published",
+   "order": 7
+  },
+  "p08": {
+   "name": "Calacatta Mediceo",
+   "finish": "Polished",
+   "tone": "light",
+   "atlas": 7,
+   "status": "published",
+   "order": 8
+  },
+  "p09": {
+   "name": "Sabbia",
+   "finish": "Matt",
+   "tone": "warm",
+   "atlas": 8,
+   "status": "published",
+   "order": 9
+  },
+  "p10": {
+   "name": "Statuarietto",
+   "finish": "Polished",
+   "tone": "light",
+   "atlas": 9,
+   "status": "published",
+   "order": 10
+  },
+  "p11": {
+   "name": "Nero Greco",
+   "finish": "Matt",
+   "tone": "dark",
+   "atlas": 10,
+   "status": "published",
+   "order": 11
+  },
+  "p12": {
+   "name": "Nero Greco",
+   "finish": "Polished",
+   "tone": "dark",
+   "atlas": 11,
+   "status": "published",
+   "order": 12
+  },
+  "p13": {
+   "name": "Statuario Altissimo",
+   "finish": "Polished",
+   "tone": "light",
+   "atlas": 12,
+   "status": "published",
+   "order": 13
+  },
+  "p14": {
+   "name": "Statuario Altissimo",
+   "finish": "Soft",
+   "tone": "light",
+   "atlas": 13,
+   "status": "published",
+   "order": 14
+  },
+  "p15": {
+   "name": "Sahara Noir Extra",
+   "finish": "Polished",
+   "tone": "dark",
+   "atlas": 14,
+   "status": "published",
+   "order": 15
+  },
+  "p16": {
+   "name": "Sahara Noir Extra",
+   "finish": "Matt",
+   "tone": "dark",
+   "atlas": 15,
+   "status": "published",
+   "order": 16
+  },
+  "p17": {
+   "name": "Bianco Assoluto",
+   "finish": "Polished",
+   "tone": "light",
+   "atlas": 16,
+   "status": "published",
+   "order": 17
+  },
+  "p18": {
+   "name": "Bianco Assoluto",
+   "finish": "Matt",
+   "tone": "light",
+   "atlas": 17,
+   "status": "published",
+   "order": 18
+  },
+  "p19": {
+   "name": "Ardesia Nero a Spacco",
+   "finish": "Matt",
+   "tone": "dark",
+   "atlas": 18,
+   "status": "published",
+   "order": 19
+  },
+  "p20": {
+   "name": "Ardesia Bianco a Spacco",
+   "finish": "Matt",
+   "tone": "light",
+   "atlas": 19,
+   "status": "published",
+   "order": 20
+  },
+  "p21": {
+   "name": "Pietra di Savoia Antracite",
+   "finish": "Matt",
+   "tone": "grey",
+   "atlas": 20,
+   "status": "published",
+   "order": 21
+  },
+  "p22": {
+   "name": "Pietra di Savoia Grigia",
+   "finish": "Matt",
+   "tone": "grey",
+   "atlas": 21,
+   "status": "published",
+   "order": 22
+  },
+  "p23": {
+   "name": "Calacatta Michelangelo",
+   "finish": "Polished",
+   "tone": "light",
+   "atlas": 22,
+   "status": "published",
+   "order": 23
+  },
+  "p24": {
+   "name": "Calacatta Michelangelo",
+   "finish": "Matt",
+   "tone": "light",
+   "atlas": 23,
+   "status": "published",
+   "order": 24
+  },
+  "p25": {
+   "name": "Pietra Grey",
+   "finish": "Polished",
+   "tone": "grey",
+   "atlas": 24,
+   "status": "published",
+   "order": 25
+  },
+  "p26": {
+   "name": "Pietra Grey",
+   "finish": "Matt",
+   "tone": "grey",
+   "atlas": 25,
+   "status": "published",
+   "order": 26
+  },
+  "p27": {
+   "name": "Bianco Lasa",
+   "finish": "Polished",
+   "tone": "light",
+   "atlas": 26,
+   "status": "published",
+   "order": 27
+  },
+  "p28": {
+   "name": "Calacatta Black",
+   "finish": "Matt",
+   "tone": "dark",
+   "atlas": 27,
+   "status": "published",
+   "order": 28
+  },
+  "p29": {
+   "name": "Travertino Bianco",
+   "finish": "Matt",
+   "tone": "warm",
+   "atlas": 28,
+   "status": "published",
+   "order": 29
+  }
+ },
+ "projects": {
+  "j01": {
+   "name": "KAUST Housing, Thuwal",
+   "nameAr": "مساكن كاوست (جامعة الملك عبدالله للعلوم والتقنية)، ثول",
+   "scope": "Kitchen countertops",
+   "scopeAr": "أسطح مطابخ",
+   "contractor": "Nesma",
+   "status": "published",
+   "order": 1
+  },
+  "j02": {
+   "name": "Baylasun Hotel, Thuwal",
+   "nameAr": "فندق بايلاسون، ثول",
+   "scope": "Kitchen countertops, vanities",
+   "scopeAr": "أسطح مطابخ، وحدات حمّام",
+   "contractor": "Zuhair Zahran",
+   "status": "published",
+   "order": 2
+  },
+  "j03": {
+   "name": "Mövenpick Hotel, Jeddah",
+   "nameAr": "فندق موفنبيك، جدة",
+   "scope": "Kitchen countertops, vanities",
+   "scopeAr": "أسطح مطابخ، وحدات حمّام",
+   "contractor": "Unidecor",
+   "status": "published",
+   "order": 3
+  },
+  "j04": {
+   "name": "Four Seasons Hotel, Riyadh",
+   "nameAr": "فندق فورسيزونز، الرياض",
+   "scope": "Kitchen countertops, TV units",
+   "scopeAr": "أسطح مطابخ، وحدات تلفزيون",
+   "contractor": "Absal Paul",
+   "status": "published",
+   "order": 4
+  },
+  "j05": {
+   "name": "ISG American & British Schools, Dhahran",
+   "nameAr": "مدارس ISG الأمريكية والبريطانية، الظهران",
+   "scope": "Vanities",
+   "scopeAr": "وحدات حمّام",
+   "contractor": "ACC",
+   "status": "published",
+   "order": 5
+  },
+  "j06": {
+   "name": "InterContinental The Red Sea Resort (HC2), Shura Island",
+   "nameAr": "منتجع إنتركونتيننتال البحر الأحمر (HC2)، جزيرة شورى",
+   "scope": "Vanities, countertops",
+   "scopeAr": "وحدات حمّام، أسطح عمل",
+   "contractor": "Saudi Icon",
+   "status": "published",
+   "order": 6
+  },
+  "j07": {
+   "name": "Amaad Business Park, Dhahran",
+   "nameAr": "أعماد بيزنس بارك، الظهران",
+   "scope": "Kitchen countertops, vanities",
+   "scopeAr": "أسطح مطابخ، وحدات حمّام",
+   "contractor": "Sinohydro",
+   "status": "published",
+   "order": 7
+  },
+  "j08": {
+   "name": "Novotel Hotel, Jeddah",
+   "nameAr": "فندق نوفوتيل، جدة",
+   "scope": "Vanities",
+   "scopeAr": "وحدات حمّام",
+   "contractor": "Orient Con",
+   "status": "published",
+   "order": 8
+  }
+ },
+ "slides": {
+  "s01": {
+   "slab": "Statuario Altissimo",
+   "label": "Countertops",
+   "labelAr": "أسطح العمل",
+   "swatch": "f2174050bda7728f2222d952df5e6531",
+   "bd": "77408f871cc2d0064672f1f6cd091c45",
+   "order": 1
+  },
+  "s02": {
+   "slab": "Calacatta Mediceo",
+   "label": "Vanities",
+   "labelAr": "وحدات الحمّام",
+   "swatch": "42964c56a52ccc3c0ce8901b75037673",
+   "bd": "208bd412596c4d18d44c85a696bdf38a",
+   "order": 2
+  },
+  "s03": {
+   "slab": "Sahara Noir Extra",
+   "label": "Big Slabs",
+   "labelAr": "الألواح الكبيرة",
+   "swatch": "62cb9b07933c1a2950a11811be16c5bf",
+   "bd": "959d70074454a20d8b65fc5d3abe7e9d",
+   "order": 3
+  },
+  "s04": {
+   "slab": "Noir Desir",
+   "label": "Showroom Lifestyle",
+   "labelAr": "أجواء صالة العرض",
+   "swatch": "98ca95978d7b6d53f6385bbd34cfd55f",
+   "bd": "27a190f5ed82c5e11d2f610526c633d9",
+   "order": 4
+  },
+  "s05": {
+   "slab": "Bianco Statuario Venato",
+   "label": "Seasonal Campaign",
+   "labelAr": "حملة الموسم",
+   "swatch": "43b39e9fdead64f9b380964388664774",
+   "bd": "445f32eabc1bfd5b570893197c09b541",
+   "order": 5
+  }
+ },
+ "stats": {
+  "t01": {
+   "n": "2015",
+   "l": "Founded",
+   "lAr": "سنة التأسيس",
+   "order": 1
+  },
+  "t02": {
+   "n": "3",
+   "l": "Cities",
+   "lAr": "مدن",
+   "order": 2
+  },
+  "t03": {
+   "n": "50+",
+   "l": "Talented team",
+   "lAr": "فريق متميز",
+   "order": 3
+  }
+ },
+ "tabs": {
+  "g01": {
+   "title": "Countertops",
+   "titleAr": "أسطح العمل",
+   "desc": "Modern & elegant surfaces for kitchens and bathrooms",
+   "descAr": "أسطح عصرية وأنيقة للمطابخ والحمّامات",
+   "bd": "77408f871cc2d0064672f1f6cd091c45",
+   "order": 1
+  },
+  "g02": {
+   "title": "Vanities",
+   "titleAr": "وحدات الحمّام",
+   "desc": "Statement pieces in premium natural stone",
+   "descAr": "قطع مميزة من الحجر الطبيعي الفاخر",
+   "bd": "208bd412596c4d18d44c85a696bdf38a",
+   "order": 2
+  },
+  "g03": {
+   "title": "Big Slabs",
+   "titleAr": "الألواح الكبيرة",
+   "desc": "Full-size slabs of exquisite natural beauty",
+   "descAr": "ألواح كاملة المقاس بجمال طبيعي استثنائي",
+   "bd": "959d70074454a20d8b65fc5d3abe7e9d",
+   "order": 3
+  },
+  "g04": {
+   "title": "Why ASTOH?",
+   "titleAr": "لماذا أسطح؟",
+   "desc": "A curated selection of our most sought-after stones",
+   "descAr": "تشكيلة منتقاة من أكثر أحجارنا طلبًا",
+   "bd": "27a190f5ed82c5e11d2f610526c633d9",
+   "order": 4
+  }
+ }
+}

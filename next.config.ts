@@ -1,15 +1,9 @@
 import type { NextConfig } from "next";
-import createNextIntlPlugin from "next-intl/plugin";
-
-const withNextIntl = createNextIntlPlugin();
 
 const nextConfig: NextConfig = {
-  images: {
-    formats: ["image/avif", "image/webp"],
-    remotePatterns: [
-      { protocol: "https", hostname: "www.laminam.com" },
-    ],
+  async redirects() {
+    return [{ source: "/", destination: "/en", permanent: false }];
   },
 };
 
-export default withNextIntl(nextConfig);
+export default nextConfig;
