@@ -13,15 +13,23 @@ export const revalidate = 3600;
 export const dynamicParams = false;
 export const generateStaticParams = () => LOCALES.map((locale) => ({ locale }));
 
-export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://astoh.sa"),
-  title: { default: "ASTOH - Premium Stone Surfaces", template: "%s | ASTOH" },
-  description: "ASTOH - premium countertops, vanities and slabs crafted in Saudi Arabia since 2015. Exclusive Saudi distributor of Laminam surfaces.",
-  icons: { icon: "/logo.png" },
-  openGraph: { type: "website", siteName: "ASTOH", images: [{ url: "/logo.png" }] },
-  twitter: { card: "summary_large_image" },
-  alternates: { types: { "text/plain": "/llms.txt" } },
-};
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const ar = locale === "ar";
+  const name = ar ? "أسطح" : "ASTOH";
+  const description = ar
+    ? "أسطح — أسطح عمل ووحدات حمّام وألواح حجرية فاخرة تُصنع في المملكة العربية السعودية منذ 2015. الموزّع الحصري لأسطح Laminam في المملكة."
+    : "ASTOH - premium countertops, vanities and slabs crafted in Saudi Arabia since 2015. Exclusive Saudi distributor of Laminam surfaces.";
+  return {
+    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://astoh.sa"),
+    title: { default: ar ? "أسطح | أسطح الحجر الفاخرة" : "ASTOH - Premium Stone Surfaces", template: "%s | " + name },
+    description,
+    icons: { icon: "/logo.png" },
+    openGraph: { type: "website", siteName: name, locale: ar ? "ar_SA" : "en_US", images: [{ url: "/logo.png" }] },
+    twitter: { card: "summary_large_image" },
+    alternates: { types: { "text/plain": "/llms.txt" } },
+  };
+}
 
 export default async function LocaleLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;
