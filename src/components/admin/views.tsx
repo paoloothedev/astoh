@@ -1,6 +1,7 @@
 "use client";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
+import UsersPanel from "./UsersPanel";
 import { useRef, useState } from "react";
 import { B, IMG, SLAB_AREA } from "@/lib/assets";
 import { loc } from "@/lib/i18n";
@@ -271,6 +272,7 @@ export function ViewSettings({ ctx }: { ctx: Ctx }) {
           <button className="btn btn-g" onClick={() => { if (arm) { setArm(false); op(() => data.resetToSeed(), t.saved); } else setArm(true); }}><span>{arm ? t.confirm : ar ? "العودة للبيانات الأصلية" : "Reset to original content"}</span></button>
         </div>
       </div>
+      <UsersPanel ctx={ctx} />
       <div className="row"><button className="btn btn-p" onClick={() => op(() => data.write("cfg", "site", s), t.saved)}><span>{t.save}</span></button></div>
     </>
   );
